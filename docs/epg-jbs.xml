@@ -3,328 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="jbs">
-    <title>America at 250 "A Concert Celebration"</title>
-    <desc>Highlights from a concert celebrating how Jewish music has shaped America and how America has shaped Jewish music, featuring Cantors Azi Schwartz, Mira Davis, Arielle Reisner, comedian Judy Gold and others, from New York's Park Avenue Synagogue.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130130000 +0000" stop="20261130133000 +0000" channel="jbs">
-    <title>ILTV News Sunday</title>
-    <desc>ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130133000 +0000" stop="20261130140000 +0000" channel="jbs">
-    <title>ILTV Insider</title>
-    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="jbs">
-    <title>Jewish 101 "God Unseen"</title>
-    <desc>In a continuing study of what it means to say that "the Torah is written by God," a discussion of the famous Talmudic story which teaches that Jews do not listen to voices from heaven to understand the Torah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Cholent: The Most Jewish Food"</title>
-    <desc>Food historian Joel Haber traces the Shabbat stew from ancient Babylon to Brooklyn, revealing how one overnight pot traveled with the Jewish people around the world, and why cholent may be the most Jewish food on earth.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="jbs">
-    <title>Living as a Person of Faith</title>
-    <desc>Elana Stein Hain from Shalom Hartman Institute explores what Jewish faith demands in an era of isolation and uncertainty, drawing on ancient wisdom to consider the meaning of modern emunah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130170000 +0000" stop="20261130173000 +0000" channel="jbs">
-    <title>ILTV News Sunday</title>
-    <desc>ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130173000 +0000" stop="20261130180000 +0000" channel="jbs">
-    <title>ILTV Insider</title>
-    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="jbs">
-    <title>Hope in Action "Young Israeli Leadership in a Divided World"</title>
-    <desc>Ronit Heyd, VP and director of Hartman’s Center for Israeli &amp; Jewish Identity, and three alumni of its Hazon leadership program examine the future of Israeli democracy, election integrity, political culture and the role of world Jewry.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Haviv Rettig Gur"</title>
-    <desc>Haviv Rettig Gur, senior analyst at The Times of Israel and host of Ask Haviv Anything, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="jbs">
-    <title>L'Chayim "Foodie Gil Hovav"</title>
-    <desc>Israeli celebrity chef, culinary journalist, author and TV personality Gil Hovav discusses his Jerusalem family background and his work in Israeli culinary arts and media.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="jbs">
-    <title>Jewish 101 "God Unseen"</title>
-    <desc>In a continuing study of what it means to say that "the Torah is written by God," a discussion of the famous Talmudic story which teaches that Jews do not listen to voices from heaven to understand the Torah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130220000 +0000" stop="20261130223000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130223000 +0000" stop="20261130230000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Tovah Feldshuh"</title>
-    <desc>Broadway and screen star Tovah Feldshuh joins Zibby Owens to discuss her career, her memoir Lilyville, and her role in the hit Netflix series Nobody Wants This.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130230000 +0000" stop="20261130233000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261130233000 +0000" stop="20261201000000 +0000" channel="jbs">
-    <title>Good Week Israel</title>
-    <desc>Good Week Israel takes a look into the stories and people that make up Israeli life.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261201000000 +0000" stop="20261201010000 +0000" channel="jbs">
-    <title>JL Minute "News and Analysis of Weekly Events in Israel"</title>
-    <desc>JNS Bureau Chief Alex Traiman and journalist Josh Hasten break down the week’s events in Israel, offering clear, timely news and analysis on The Jerusalem Minute.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201010000 +0000" stop="20261201013000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>JBS original conversation series featuring Abigail Pogrebin in discussion with Jewish leaders, authors, and more.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201013000 +0000" stop="20261201020000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Tovah Feldshuh"</title>
-    <desc>Totally Booked with Zibby Owens offers interviews centered around books, authors and story creators.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201020000 +0000" stop="20261201030000 +0000" channel="jbs">
-    <title>L'Chayim "Rabba Sara Hurwitz"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201030000 +0000" stop="20261201033000 +0000" channel="jbs">
-    <title>Good Week Israel</title>
-    <desc>Good Week Israel takes a look into the stories and people that make up Israeli life.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261201033000 +0000" stop="20261201040000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201040000 +0000" stop="20261201043000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>JBS original conversation series featuring Abigail Pogrebin in discussion with Jewish leaders, authors, and more.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201043000 +0000" stop="20261201050000 +0000" channel="jbs">
-    <title>Re-CHARGING Reform Judaism "Rabbi Buchdahl"</title>
-    <desc>A conference on the future of Reform Judaism from Stephen Wise Free Synagogue.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201050000 +0000" stop="20261201060000 +0000" channel="jbs">
-    <title>L'Chayim "Rabba Sara Hurwitz"</title>
-    <desc>A conversation with the first woman Orthodox rabbi, Rabba Sara Hurwitz of Hebrew Institute of Riverdale, and Dean of Yeshivat Maharat, who describes her personal journey, her commitment to Jewish Law (Halacha), and issues of concern to Orthodox women.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201060000 +0000" stop="20261201063000 +0000" channel="jbs">
-    <title>Good Week Israel</title>
-    <desc>Good Week Israel takes a look into the stories and people that make up Israeli life.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261201063000 +0000" stop="20261201070000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201070000 +0000" stop="20261201073000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201073000 +0000" stop="20261201080000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Tovah Feldshuh"</title>
-    <desc>Broadway and screen star Tovah Feldshuh joins Zibby Owens to discuss her career, her memoir Lilyville, and her role in the hit Netflix series Nobody Wants This.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201080000 +0000" stop="20261201090000 +0000" channel="jbs">
-    <title>L'Chayim "Rabba Sara Hurwitz"</title>
-    <desc>A conversation with the first woman Orthodox rabbi, Rabba Sara Hurwitz of Hebrew Institute of Riverdale, and Dean of Yeshivat Maharat, who describes her personal journey, her commitment to Jewish Law (Halacha), and issues of concern to Orthodox women.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="jbs">
-    <title>JL Minute "News and Analysis of Weekly Events in Israel"</title>
-    <desc>JNS Bureau Chief Alex Traiman and journalist Josh Hasten break down the week’s events in Israel, offering clear, timely news and analysis on The Jerusalem Minute.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201110000 +0000" channel="jbs">
-    <title>Jewish History In An Hour "David Myers"</title>
-    <desc>An all-encompassing survey of Jewish history by the President &amp; CEO of the Center for Jewish History, David Myers (author of Jewish History: A Very Short Introduction). From the Center of Jewish History in New York City.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="jbs">
-    <title>Re-CHARGING Reform Judaism "Rabbi Buchdahl"</title>
-    <desc>Central Synagogue Senior Rabbi Angela Buchdahl explores the science of awe and what it can teach about creating meaningful worship experiences, drawing on insights from Jewish liturgy and communal life.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="jbs">
-    <title>Good Week Israel</title>
-    <desc>Good Week Israel takes a look into the stories and people that make up Israeli life.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201150000 +0000" channel="jbs">
-    <title>The Aleph Bet "Lesson 4Episode 4"</title>
-    <desc>Learn three new Hebrew letters Aleph, Final Mem and Lamed and a new Hebrew word on this lesson on From the Aleph-Bet, an original JBS series on learning to read and understand Hebrew taught by Rabbi Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="jbs">
-    <title>JL Minute "News and Analysis of Weekly Events in Israel"</title>
-    <desc>JNS Bureau Chief Alex Traiman and journalist Josh Hasten break down the week’s events in Israel, offering clear, timely news and analysis on The Jerusalem Minute.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201160000 +0000" stop="20261201163000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201163000 +0000" stop="20261201170000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Tovah Feldshuh"</title>
-    <desc>Broadway and screen star Tovah Feldshuh joins Zibby Owens to discuss her career, her memoir Lilyville, and her role in the hit Netflix series Nobody Wants This.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201170000 +0000" stop="20261201173000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201173000 +0000" stop="20261201180000 +0000" channel="jbs">
-    <title>Good Week Israel</title>
-    <desc>Good Week Israel takes a look into the stories and people that make up Israeli life.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261201180000 +0000" stop="20261201190000 +0000" channel="jbs">
-    <title>JL Minute "News and Analysis of Weekly Events in Israel"</title>
-    <desc>JNS Bureau Chief Alex Traiman and journalist Josh Hasten break down the week’s events in Israel, offering clear, timely news and analysis on The Jerusalem Minute.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="jbs">
-    <title>Living as a Person of Faith</title>
-    <desc>Elana Stein Hain from Shalom Hartman Institute explores what Jewish faith demands in an era of isolation and uncertainty, drawing on ancient wisdom to consider the meaning of modern emunah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="jbs">
     <title>L'Chayim "Rabba Sara Hurwitz"</title>
     <desc>A conversation with the first woman Orthodox rabbi, Rabba Sara Hurwitz of Hebrew Institute of Riverdale, and Dean of Yeshivat Maharat, who describes her personal journey, her commitment to Jewish Law (Halacha), and issues of concern to Orthodox women.</desc>
@@ -361,8 +39,8 @@
     </rating>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -438,8 +116,8 @@
     </rating>
   </programme>
   <programme start="20261202090000 +0000" stop="20261202100000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -508,8 +186,8 @@
     </rating>
   </programme>
   <programme start="20261202160000 +0000" stop="20261202170000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -550,8 +228,8 @@
     </rating>
   </programme>
   <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -690,8 +368,8 @@
     </rating>
   </programme>
   <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -718,8 +396,8 @@
     </rating>
   </programme>
   <programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -977,8 +655,8 @@
     </rating>
   </programme>
   <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>

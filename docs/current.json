@@ -3,39 +3,39 @@
     "name": "Daystar",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     },
     "next": {
-      "title": "Life Today",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "Bridging the Gap",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     }
   },
   "arirang": {
     "name": "Arirang",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T12:50:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     },
     "next": {
-      "title": "SmartBiz Accelerators",
-      "start": "2026-11-30T12:50:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "title": "The Grand Heritage: ASMR",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T20:50:00+00:00"
     }
   },
   "weathernation": {
     "name": "WeatherNation",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T11:00:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T19:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
       "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T15:00:00+00:00"
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T23:00:00+00:00"
     }
   },
   "realamericasvoice": {
@@ -47,78 +47,78 @@
     "name": "QVC",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:00:00+00:00",
-      "end": "2026-11-30T14:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Must-Have Gifts",
-      "start": "2026-11-30T14:00:00+00:00",
-      "end": "2026-11-30T15:00:00+00:00"
+      "title": "Courtney's Gift Favorites",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T23:00:00+00:00"
     }
   },
   "hsn": {
     "name": "HSN",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:00:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Wake-Up! With Clarke",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T14:00:00+00:00"
+      "title": "Cyber Week Steals",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "nhkworld": {
     "name": "NHK World-Japan",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     },
     "next": {
-      "title": "NHK Newsline",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "Science View",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     }
   },
   "buzzr": {
     "name": "Buzzr",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Looking for a Medicare plan? Tune in now!",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "The Price Is Right",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "byutv": {
     "name": "BYUtv",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:00:00+00:00",
-      "end": "2026-11-30T12:34:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:30:00+00:00"
     },
     "next": {
-      "title": "BYU Devotional Address",
-      "start": "2026-11-30T12:34:00+00:00",
-      "end": "2026-11-30T13:05:00+00:00"
+      "title": "Making Good",
+      "start": "2026-12-01T21:30:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "ewtn": {
     "name": "EWTN",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T12:50:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:20:00+00:00"
     },
     "next": {
-      "title": "The Litany of the Divine Child Jesus",
-      "start": "2026-11-30T12:50:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "title": "Live Adoration From EWTN Chapel",
+      "start": "2026-12-01T20:20:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     }
   },
   "rightnowtv": {
@@ -130,26 +130,26 @@
     "name": "Classic Arts Showcase",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T11:00:00+00:00",
-      "end": "2026-11-30T15:00:00+00:00"
+      "start": "2026-12-01T19:00:00+00:00",
+      "end": "2026-12-01T23:00:00+00:00"
     },
     "next": {
       "title": "Classic Arts Showcase",
-      "start": "2026-11-30T15:00:00+00:00",
-      "end": "2026-11-30T19:00:00+00:00"
+      "start": "2026-12-01T23:00:00+00:00",
+      "end": "2026-12-02T03:00:00+00:00"
     }
   },
   "nrbtv": {
     "name": "NRB TV",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     },
     "next": {
-      "title": "Prophecy in the News",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "Pray in Jesus' Name",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     }
   },
   "smtv": {
@@ -161,13 +161,13 @@
     "name": "Impact",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     },
     "next": {
-      "title": "The Potter's Touch Classics With Bishop T.D. Jakes",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "International Fellowship of Christians and Jews",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     }
   },
   "tvriworld": {
@@ -179,19 +179,27 @@
     "name": "NOST",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:00:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Real People",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T14:00:00+00:00"
+      "title": "Bonanza",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "faithworld": {
     "name": "Faith World TV",
-    "current": null,
-    "next": null
+    "current": {
+      "title": "Unknown",
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
+    },
+    "next": {
+      "title": "TV Ireland with Henry Mc Glade",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
+    }
   },
   "bctv": {
     "name": "Being Catholic TV",
@@ -202,26 +210,26 @@
     "name": "Create",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T19:30:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     },
     "next": {
-      "title": "This Old House",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "Cook's Country",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     }
   },
   "world": {
     "name": "World Channel",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:28:00+00:00",
-      "end": "2026-11-30T12:43:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Short Program",
-      "start": "2026-11-30T12:43:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "title": "Spiritual Audacity: The Abraham Joshua Heschel Story",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "skyweather": {
@@ -233,65 +241,65 @@
     "name": "ROAR",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Paid Programming",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "America's Funniest Home Videos",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "thenest": {
     "name": "The Nest",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Looking for a Medicare plan? Tune in now!",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "Ice Road Truckers",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "comet": {
     "name": "Comet",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "Looking for a Medicare plan? Tune in now!",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "Grimm",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "charge": {
     "name": "Charge!",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     },
     "next": {
-      "title": "National News Desk",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T13:30:00+00:00"
+      "title": "CSI: Miami",
+      "start": "2026-12-01T21:00:00+00:00",
+      "end": "2026-12-01T22:00:00+00:00"
     }
   },
   "jltv": {
     "name": "JLTV",
     "current": {
       "title": "Unknown",
-      "start": "2026-11-30T12:30:00+00:00",
-      "end": "2026-11-30T13:00:00+00:00"
+      "start": "2026-12-01T20:00:00+00:00",
+      "end": "2026-12-01T20:30:00+00:00"
     },
     "next": {
-      "title": "The J Report With Brad Pomerance",
-      "start": "2026-11-30T13:00:00+00:00",
-      "end": "2026-11-30T14:00:00+00:00"
+      "title": "Soupy Sales",
+      "start": "2026-12-01T20:30:00+00:00",
+      "end": "2026-12-01T21:00:00+00:00"
     }
   }
 }
