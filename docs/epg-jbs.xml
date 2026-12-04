@@ -3,258 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261203010000 +0000" stop="20261203020000 +0000" channel="jbs">
-    <title>Robert Siegel "What's Next in Washington 2027"</title>
-    <desc>Legendary radio host of All Things Considered for over 30 years Robert Siegel hosts a forum, interviewing experts on vital issues and challenges in our world arising now from the global pandemic. A series from American Friends of Rabin Medical (AFRMC).</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203020000 +0000" stop="20261203030000 +0000" channel="jbs">
-    <title>L'Chayim "Russell Robinson, JNF"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203030000 +0000" stop="20261203033000 +0000" channel="jbs">
-    <title>America at 250 "A Concert Celebration"</title>
-    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203033000 +0000" stop="20261203040000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203040000 +0000" stop="20261203043000 +0000" channel="jbs">
-    <title>Defending Israel "Poppy Coburn"</title>
-    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris shares his perspectives of the Hamas-triggered war with Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Love It or Not, They Need Israel"</title>
-    <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203050000 +0000" stop="20261203060000 +0000" channel="jbs">
-    <title>L'Chayim "Russell Robinson, JNF"</title>
-    <desc>JNF CEO Russell Robinson became Jewish National Fund’s Chief Executive Officer in September 1997, the youngest CEO in its then almost 100-year history.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="jbs">
-    <title>ILTV Insider</title>
-    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203070000 +0000" stop="20261203080000 +0000" channel="jbs">
-    <title>Robert Siegel "What's Next in Washington 2027"</title>
-    <desc>Robert Siegel is joined by NPR’s Tamara Keith, Columbia Business School’s Abby Joseph Cohen and political scholar Norm Ornstein for a panel discussion on the political landscape ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203080000 +0000" stop="20261203090000 +0000" channel="jbs">
-    <title>L'Chayim "Russell Robinson, JNF"</title>
-    <desc>JNF CEO Russell Robinson became Jewish National Fund’s Chief Executive Officer in September 1997, the youngest CEO in its then almost 100-year history.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203090000 +0000" stop="20261203100000 +0000" channel="jbs">
-    <title>Robert Siegel "What's Next in Washington 2027"</title>
-    <desc>Robert Siegel is joined by NPR’s Tamara Keith, Columbia Business School’s Abby Joseph Cohen and political scholar Norm Ornstein for a panel discussion on the political landscape ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261203110000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "David Ashear: Trusting in God"</title>
-    <desc>Rabbi David Ashear, author of the bestselling Living Emunah series, shares how a self-described worrier discovered emunah (faith) and bitachon (trust), and how anyone can trade worry for trust, one day at a time.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203110000 +0000" stop="20261203113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203113000 +0000" stop="20261203120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203130000 +0000" stop="20261203133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203133000 +0000" stop="20261203140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Love It or Not, They Need Israel"</title>
-    <desc>Micah Halpern offers his perspective on why countries may condemn, sanction and rail against Israel while remaining deeply reliant on what Israel contributes to the world.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203140000 +0000" stop="20261203150000 +0000" channel="jbs">
-    <title>Jewish 101 "God Unseen"</title>
-    <desc>In a continuing study of what it means to say that "the Torah is written by God," a discussion of the famous Talmudic story which teaches that Jews do not listen to voices from heaven to understand the Torah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Israel’s Elusive Search for Unity"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi debate whether unity is a solution to Israel's challenges or a way of postponing necessary disagreements.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203160000 +0000" stop="20261203170000 +0000" channel="jbs">
-    <title>Robert Siegel "What's Next in Washington 2027"</title>
-    <desc>Robert Siegel is joined by NPR’s Tamara Keith, Columbia Business School’s Abby Joseph Cohen and political scholar Norm Ornstein for a panel discussion on the political landscape ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203173000 +0000" stop="20261203180000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Love It or Not, They Need Israel"</title>
-    <desc>Micah Halpern offers his perspective on why countries may condemn, sanction and rail against Israel while remaining deeply reliant on what Israel contributes to the world.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203183000 +0000" channel="jbs">
-    <title>Defending Israel "Poppy Coburn"</title>
-    <desc>Poppy Coburn, Associate Comments Editor at London-based The Telegraph, joins David Harris to discuss Britain’s uncertain future, risks to free speech, rising antisemitism and the UK’s declining ties with Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203183000 +0000" stop="20261203190000 +0000" channel="jbs">
-    <title>A Special Look "Jean Meltzer"</title>
-    <desc>Bestselling novelist and leading advocate for Jewish joy and authentic representation, Jean Meltzer joins Teisha Bader to share her story, her passion and her book, The Eight Heartbreaks of Chanukah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203190000 +0000" stop="20261203193000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="jbs">
-    <title>Re-CHARGING Reform Judaism "Rabbi Buchdahl"</title>
-    <desc>Central Synagogue Senior Rabbi Angela Buchdahl explores the science of awe and what it can teach about creating meaningful worship experiences, drawing on insights from Jewish liturgy and communal life.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="jbs">
-    <title>L'Chayim "Russell Robinson, JNF"</title>
-    <desc>JNF CEO Russell Robinson became Jewish National Fund’s Chief Executive Officer in September 1997, the youngest CEO in its then almost 100-year history.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="jbs">
-    <title>Jewish 101 "God Unseen"</title>
-    <desc>In a continuing study of what it means to say that "the Torah is written by God," a discussion of the famous Talmudic story which teaches that Jews do not listen to voices from heaven to understand the Torah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261203230000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "David Ashear: Trusting in God"</title>
-    <desc>Rabbi David Ashear, author of the bestselling Living Emunah series, shares how a self-described worrier discovered emunah (faith) and bitachon (trust), and how anyone can trade worry for trust, one day at a time.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261203233000 +0000" stop="20261204000000 +0000" channel="jbs">
-    <title>Defending Israel "Poppy Coburn"</title>
-    <desc>Poppy Coburn, Associate Comments Editor at London-based The Telegraph, joins David Harris to discuss Britain’s uncertain future, risks to free speech, rising antisemitism and the UK’s declining ties with Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Emma Heming Willis, Cleo Wade and Tess Sanchez"</title>
-    <desc>Bestselling authors Emma Heming Willis, Cleo Wade and Tess Sanchez join Zibby Owens for a conversation about unexpected pivots, resilience and hope.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Brianna Wu"</title>
-    <desc>Being Jewish explores Jewish Identity with unfiltered conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204030000 +0000" channel="jbs">
-    <title>L'Chayim "Stephen Schwartz"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261204030000 +0000" stop="20261204033000 +0000" channel="jbs">
-    <title>A Special Look "Jean Meltzer"</title>
-    <desc>JBS Host Teisha Bader shines a light on guests and topics shaping American and Israeli culture, society, and experience.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261204033000 +0000" stop="20261204040000 +0000" channel="jbs">
     <title>JBS Daily News</title>
     <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
@@ -3051,6 +2799,265 @@
   <programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="jbs">
     <title>The ISGAP Hour "Fighting Antisemitism"</title>
     <desc>The ISGAP Hour is a series on antisemitism from ISGAP.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="jbs">
+    <title>L'Chayim "Raphael Shore"</title>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217033000 +0000" channel="jbs">
+    <title>Rabbi Hirsch "Weekly Sermon"</title>
+    <desc>Rabbi Ammiel Hirsch is the senior rabbi of the Stephen Wise Free Synagogue in New York City.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217040000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="jbs">
+    <title>L'Chayim "Raphael Shore"</title>
+    <desc>Rabbi Raphael Shore discusses his film-based organizations, “Jerusalem U” and “The Clarion Project,” and the work he is doing to educate Jews and to expose the dangers of Islamic extremism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217063000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217063000 +0000" stop="20261217070000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217070000 +0000" stop="20261217080000 +0000" channel="jbs">
+    <title>The ISGAP Hour "Fighting Antisemitism"</title>
+    <desc>ISGAP leaders Dr. Charles Asher Small and David Harris in conversation on fighting antisemitism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217090000 +0000" channel="jbs">
+    <title>L'Chayim "Raphael Shore"</title>
+    <desc>Rabbi Raphael Shore discusses his film-based organizations, “Jerusalem U” and “The Clarion Project,” and the work he is doing to educate Jews and to expose the dangers of Islamic extremism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217093000 +0000" channel="jbs">
+    <title>Millie Magid "Israel &amp; Advocacy"</title>
+    <desc>Peruvian-born American Jewish activist and philanthropist Millie Magid joins JNS Features Editor Steve Linde to share her story and discuss her longtime support for Israel and her humanitarian, medical and advocacy work.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217093000 +0000" stop="20261217100000 +0000" channel="jbs">
+    <title>Rabbi Hirsch "Weekly Sermon"</title>
+    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217110000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Tanya Zuckerbrot: Pain &amp; Purpose"</title>
+    <desc>Tanya Zuckerbrot, the dietitian behind the F-Factor high-fiber diet, shares how she built her company, survived a relentless online campaign, found her way back to faith, and why she stands up for Israel and the Jewish people.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217113000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217113000 +0000" stop="20261217120000 +0000" channel="jbs">
+    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
+    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217130000 +0000" stop="20261217133000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217133000 +0000" stop="20261217140000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217150000 +0000" channel="jbs">
+    <title>Jewish 101 "Complete Jew"</title>
+    <desc>The study of Jewish ritual observance and the relationship between ritual observance and Jewish ethics, and why being a "lovely person" does not constitute a "complete Jew."</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217150000 +0000" stop="20261217160000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="jbs">
+    <title>The ISGAP Hour "Fighting Antisemitism"</title>
+    <desc>ISGAP leaders Dr. Charles Asher Small and David Harris in conversation on fighting antisemitism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217173000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="jbs">
+    <title>Millie Magid "Israel &amp; Advocacy"</title>
+    <desc>Peruvian-born American Jewish activist and philanthropist Millie Magid joins JNS Features Editor Steve Linde to share her story and discuss her longtime support for Israel and her humanitarian, medical and advocacy work.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="jbs">
+    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
+    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="jbs">
+    <title>Rabbi Hirsch "Weekly Sermon"</title>
+    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="jbs">
+    <title>L'Chayim "Raphael Shore"</title>
+    <desc>Rabbi Raphael Shore discusses his film-based organizations, “Jerusalem U” and “The Clarion Project,” and the work he is doing to educate Jews and to expose the dangers of Islamic extremism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="jbs">
+    <title>Jewish 101 "Complete Jew"</title>
+    <desc>The study of Jewish ritual observance and the relationship between ritual observance and Jewish ethics, and why being a "lovely person" does not constitute a "complete Jew."</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Tanya Zuckerbrot: Pain &amp; Purpose"</title>
+    <desc>Tanya Zuckerbrot, the dietitian behind the F-Factor high-fiber diet, shares how she built her company, survived a relentless online campaign, found her way back to faith, and why she stands up for Israel and the Jewish people.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261217233000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="jbs">
+    <title>Totally Booked "Zibby Owens with Maria Shriver"</title>
+    <desc>Maria Shriver joins Zibby Owens for a conversation about identity, reinvention, faith, family and finding purpose, inspired by Zibby’s Between Chapters and Shriver’s poetry collection I Am Maria.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
+    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="jbs">
+    <title>L'Chayim "Orin Wolf"</title>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="jbs">
+    <title>Selma Blair "Jewish Identity and Joy"</title>
+    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
