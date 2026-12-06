@@ -3,188 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="jbs">
-    <title>Shalom Kids "Lights of Chanukah"</title>
-    <desc>Delightful animated fantasy-adventure about Chanukah developed by the Gesher Foundation and narrated by Judd Hirsh. Featuring the voices of Leonard Nimoy and Paul Michael Glaser, "Lights" is a holiday film for the entire family.</desc>
-    <rating system="MPAA">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261205123000 +0000" stop="20261205130000 +0000" channel="jbs">
-    <title>Shalom Kids "Mr. Bookstein's Store for Chanukah"</title>
-    <desc>Learn about Chanukah, the festival of lights, with Shifra, Darah, and Fella on this episode of Mr. Bookstein's Store. A JBS original children's series.</desc>
-    <rating system="MPAA">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261205130000 +0000" stop="20261205133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205133000 +0000" stop="20261205143000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "David Ashear: Trusting in God"</title>
-    <desc>Rabbi David Ashear, author of the bestselling Living Emunah series, shares how a self-described worrier discovered emunah (faith) and bitachon (trust), and how anyone can trade worry for trust, one day at a time.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205143000 +0000" stop="20261205160000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205160000 +0000" stop="20261205173000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="jbs">
-    <title>Torah Parsha "Vayeshev"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205193000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205193000 +0000" stop="20261205210000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "David Ashear: Trusting in God"</title>
-    <desc>Rabbi David Ashear, author of the bestselling Living Emunah series, shares how a self-described worrier discovered emunah (faith) and bitachon (trust), and how anyone can trade worry for trust, one day at a time.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261205223000 +0000" channel="jbs">
-    <title>Eppes Essen "Yiddish at Pasternak RestaurantEpisode Ep. 2"</title>
-    <desc>Hosts Mike Burstyn and Perla Karney savor traditional Jewish dishes and share family stories in Yiddish at Pasternak Restaurant, a historic gem in a once-vibrant Jewish neighborhood of Berlin, Germany.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205223000 +0000" stop="20261205230000 +0000" channel="jbs">
-    <title>Chanukah Night 2 "With Teisha Bader"</title>
-    <desc>Celebrate the Second Night of Chanukah with JBS.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="jbs">
-    <title>L'Chayim "Rabba Sara Hurwitz"</title>
-    <desc>A conversation with the first woman Orthodox rabbi, Rabba Sara Hurwitz of Hebrew Institute of Riverdale, and Dean of Yeshivat Maharat, who describes her personal journey, her commitment to Jewish Law (Halacha), and issues of concern to Orthodox women.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206003000 +0000" stop="20261206010000 +0000" channel="jbs">
-    <title>Defending Israel "Poppy Coburn"</title>
-    <desc>Poppy Coburn, Associate Comments Editor at London-based The Telegraph, joins David Harris to discuss Britain’s uncertain future, risks to free speech, rising antisemitism and the UK’s declining ties with Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="jbs">
-    <title>Robert Siegel "What's Next in Washington 2027"</title>
-    <desc>Legendary radio host of All Things Considered for over 30 years Robert Siegel hosts a forum, interviewing experts on vital issues and challenges in our world arising now from the global pandemic. A series from American Friends of Rabin Medical (AFRMC).</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206030000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Emma Heming Willis, Cleo Wade and Tess Sanchez"</title>
-    <desc>Totally Booked with Zibby Owens offers interviews centered around books, authors and story creators.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206040000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Chanukah Night 2 and Jonah Platt with Brianna Wu"</title>
-    <desc>Being Jewish explores Jewish Identity with unfiltered conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206050000 +0000" channel="jbs">
-    <title>The Great Latke Debate</title>
-    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Emma Heming Willis, Cleo Wade and Tess Sanchez"</title>
-    <desc>Bestselling authors Emma Heming Willis, Cleo Wade and Tess Sanchez join Zibby Owens for a conversation about unexpected pivots, resilience and hope.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Chanukah Night 2 and Jonah Platt with Brianna Wu"</title>
-    <desc>Celebrate the Second Night of Chanukah with JBS, followed by Jonah Platt’s conversation with progressive activist Brianna Wu.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206080000 +0000" channel="jbs">
-    <title>The Great Latke Debate</title>
-    <desc>Eating latkes can feel almost as important as lighting the menorah, but which topping is best? Debaters present oral arguments on behalf of applesauce, sour cream, ketchup and more in the Great Latke Topping Debate from Moment Magazine.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="jbs">
-    <title>A Night of Light "Interfaith Concert"</title>
-    <desc>Faith community leaders Cantor Dan Mutlu (Central Syn), Rev Adriene Thorne (Riverside Church), Rabbi David Ingber (Romemu) and others join for music and celebration in solidarity with Israel in a concert hosted by Cantor Azi Schwartz (Park Ave Syn)</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="jbs">
-    <title>JFNA GA 2026 "Opening Plenary"</title>
-    <desc>The JFNA GA opens with a plenary taking stock of the challenges and opportunities shaping Jewish life in North America and Israel, featuring Rabbi David Ingber and former Secretaries of State Mike Pompeo and Antony Blinken.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261206110000 +0000" stop="20261206113000 +0000" channel="jbs">
     <title>A Special Look "Jean Meltzer"</title>
     <desc>Bestselling novelist and leading advocate for Jewish joy and authentic representation, Jean Meltzer joins Teisha Bader to share her story, her passion and her book, The Eight Heartbreaks of Hanukkah.</desc>
@@ -3065,6 +2883,139 @@
   <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="jbs">
     <title>ILTV Israel News</title>
     <desc>JBS presents ILTV English Language News from Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="jbs">
+    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
+    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="jbs">
+    <title>Shalom Kids "A Taste for Noah"</title>
+    <desc>Tasting charoset worries a young boy named Noah as his class prepares for Passover in this sweet illustrated tale written by Susan Remick Topek, with pictures by Sally Springer. A Kar-Ben book read by Ruth Golub.</desc>
+    <rating system="MPAA">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="jbs">
+    <title>Shalom Kids "Ten Tzedakah Pennies"</title>
+    <desc>What happens when a young boy has ten pennies to share with his large and loving family? He gives everyone a chance to do a mitzvah! Story by Joni Klein-Higger; illustrations by Tova Leff. From Hachai Publishing. Read by Ruth Golub.</desc>
+    <rating system="MPAA">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="jbs">
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219143000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Tanya Zuckerbrot: Pain &amp; Purpose"</title>
+    <desc>Tanya Zuckerbrot, the dietitian behind the F-Factor high-fiber diet, shares how she built her company, survived a relentless online campaign, found her way back to faith, and why she stands up for Israel and the Jewish people.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219160000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219173000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219180000 +0000" channel="jbs">
+    <title>Torah Parsha "Vayigash"</title>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <rating system="MPAA">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219193000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219210000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Tanya Zuckerbrot: Pain &amp; Purpose"</title>
+    <desc>Tanya Zuckerbrot, the dietitian behind the F-Factor high-fiber diet, shares how she built her company, survived a relentless online campaign, found her way back to faith, and why she stands up for Israel and the Jewish people.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="jbs">
+    <title>L'Chayim "Orin Wolf"</title>
+    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="jbs">
+    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
+    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="jbs">
+    <title>The ISGAP Hour "Fighting Antisemitism"</title>
+    <desc>The ISGAP Hour is a series on antisemitism from ISGAP.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="jbs">
+    <title>Totally Booked "Zibby Owens with Maria Shriver"</title>
+    <desc>Totally Booked with Zibby Owens offers interviews centered around books, authors and story creators.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
+    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="jbs">
+    <title>Robert Siegel "What's Next in Washington 2027"</title>
+    <desc>Legendary radio host of All Things Considered for over 30 years, Robert Siegel hosts a forum, interviewing experts on vital issues and challenges in our world arising now from the global pandemic. A series from American Friends of Rabin Medical (AFRMC).</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
