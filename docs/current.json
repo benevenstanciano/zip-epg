@@ -3,39 +3,39 @@
     "name": "Daystar",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Joel Osteen",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "Discovering the Jewish Jesus",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "arirang": {
     "name": "Arirang",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "K-Culture Minutes: K-Now",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T12:50:00+00:00"
+      "title": "Press Perspective",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "weathernation": {
     "name": "WeatherNation",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T11:00:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "start": "2026-12-08T13:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     },
     "next": {
       "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
-      "start": "2026-12-07T13:00:00+00:00",
-      "end": "2026-12-07T15:00:00+00:00"
+      "start": "2026-12-08T15:00:00+00:00",
+      "end": "2026-12-08T17:00:00+00:00"
     }
   },
   "realamericasvoice": {
@@ -47,78 +47,78 @@
     "name": "QVC",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T14:00:00+00:00"
+      "start": "2026-12-08T12:00:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Belle by Kim Gravel -- Fashion",
-      "start": "2026-12-07T14:00:00+00:00",
-      "end": "2026-12-07T17:00:00+00:00"
+      "title": "Dr. Denese SkinScience",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     }
   },
   "hsn": {
     "name": "HSN",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "start": "2026-12-08T13:00:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
       "title": "Wake-Up! With Clarke",
-      "start": "2026-12-07T13:00:00+00:00",
-      "end": "2026-12-07T14:00:00+00:00"
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     }
   },
   "nhkworld": {
     "name": "NHK World-Japan",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Dive in Tokyo",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "NHK Newsline",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "buzzr": {
     "name": "Buzzr",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Cindy Crawford talks about the latest breakthroughs in skincare",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "Family Feud",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "byutv": {
     "name": "BYUtv",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:33:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "BYU Devotional Address",
-      "start": "2026-12-07T12:33:00+00:00",
-      "end": "2026-12-07T13:02:00+00:00"
+      "title": "Highway to Heaven",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:50:00+00:00"
     }
   },
   "ewtn": {
     "name": "EWTN",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:00:00+00:00",
+      "end": "2026-12-08T14:15:00+00:00"
     },
     "next": {
-      "title": "Holy Land Rosary",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T12:50:00+00:00"
+      "title": "Into the Breach",
+      "start": "2026-12-08T14:15:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "rightnowtv": {
@@ -130,26 +130,26 @@
     "name": "Classic Arts Showcase",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T11:00:00+00:00",
-      "end": "2026-12-07T15:00:00+00:00"
+      "start": "2026-12-08T11:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     },
     "next": {
       "title": "Classic Arts Showcase",
-      "start": "2026-12-07T15:00:00+00:00",
-      "end": "2026-12-07T19:00:00+00:00"
+      "start": "2026-12-08T15:00:00+00:00",
+      "end": "2026-12-08T19:00:00+00:00"
     }
   },
   "nrbtv": {
     "name": "NRB TV",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Discovering the Jewish Jesus",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "David Jeremiah",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "smtv": {
@@ -161,13 +161,13 @@
     "name": "Impact",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Paid Programming",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "Discovering the Jewish Jesus",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "tvriworld": {
@@ -179,27 +179,19 @@
     "name": "NOST",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T11:05:00+00:00",
-      "end": "2026-12-07T13:35:00+00:00"
+      "start": "2026-12-08T13:38:00+00:00",
+      "end": "2026-12-08T16:30:00+00:00"
     },
     "next": {
-      "title": "The Over-the-Hill Gang Rides Again",
-      "start": "2026-12-07T13:35:00+00:00",
-      "end": "2026-12-07T15:00:00+00:00"
+      "title": "Blondie",
+      "start": "2026-12-08T16:30:00+00:00",
+      "end": "2026-12-08T17:00:00+00:00"
     }
   },
   "faithworld": {
     "name": "Faith World TV",
-    "current": {
-      "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
-    },
-    "next": {
-      "title": "Christ Kingdom Welfare Ministries",
-      "start": "2026-12-07T13:00:00+00:00",
-      "end": "2026-12-07T13:30:00+00:00"
-    }
+    "current": null,
+    "next": null
   },
   "bctv": {
     "name": "Being Catholic TV",
@@ -210,26 +202,26 @@
     "name": "Create",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Fons & Porter's Love of Quilting",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "Pati's Mexican Table",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   },
   "world": {
     "name": "World Channel",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:28:00+00:00"
+      "start": "2026-12-08T13:00:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Direct Talk",
-      "start": "2026-12-07T12:28:00+00:00",
-      "end": "2026-12-07T12:43:00+00:00"
+      "title": "Christianity at a Crossroads",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     }
   },
   "skyweather": {
@@ -241,65 +233,65 @@
     "name": "ROAR",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Inogen Portable Oxygen - No More Tanks!",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "America's Funniest Home Videos",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     }
   },
   "thenest": {
     "name": "The Nest",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Paid Programming",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "Hoarders",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     }
   },
   "comet": {
     "name": "Comet",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Paid Programming",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "Space Truckers",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T16:00:00+00:00"
     }
   },
   "charge": {
     "name": "Charge!",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Paid Programming",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "The District",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T15:00:00+00:00"
     }
   },
   "jltv": {
     "name": "JLTV",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-07T12:00:00+00:00",
-      "end": "2026-12-07T12:30:00+00:00"
+      "start": "2026-12-08T13:30:00+00:00",
+      "end": "2026-12-08T14:00:00+00:00"
     },
     "next": {
-      "title": "Israeli Krav Maga",
-      "start": "2026-12-07T12:30:00+00:00",
-      "end": "2026-12-07T13:00:00+00:00"
+      "title": "A New Way 2 Move",
+      "start": "2026-12-08T14:00:00+00:00",
+      "end": "2026-12-08T14:30:00+00:00"
     }
   }
 }
