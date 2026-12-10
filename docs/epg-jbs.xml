@@ -3,244 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Proverbs: The Original Self-Help"</title>
-    <desc>Dr. Erica Brown joins Justin Pines on Mishlei Every Day: 365 Gifts of Ancient Wisdom on Virtue and Vice, taking the Book of Proverbs one verse a day: why wisdom begins with awe, what Eishes Chayil teaches, and how to rise after we fall.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="jbs">
-    <title>For Heaven's Sake "New Government, New Beginnings?"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi take stock of Israel’s emerging government, examining its leadership, the opposition and what could change in both foreign and domestic policy.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209170000 +0000" stop="20261209173000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209173000 +0000" stop="20261209180000 +0000" channel="jbs">
-    <title>ILTV Insider</title>
-    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="jbs">
-    <title>Flame "A Chanukah Musical"</title>
-    <desc>When a family’s special shamash goes missing on the eighth night of Chanukah, they embark on a magical journey filled with familiar holiday songs, original music and family fun in this musical short from writer-director Rebecca Schoffer.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="jbs">
-    <title>Jewish 101 "Chanukah Special"</title>
-    <desc>From an adult perspective, learn the history, the story, and the celebrations of Chanukah, and why it is the quintessential expression of Jewish identity and the American principle of religious freedom. "Jewish 101" with Rabbi Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="jbs">
-    <title>L'Chayim "Shlomo Riskin"</title>
-    <desc>Shlomo Riskin, founder of Ohr Torah Stone, describes the influence upon him of Rav Soloveitchik (z”l) and the Lubavitcher Rebbe (z”l), and discusses his disagreements with today’s Chief Rabbinate of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Brianna Wu"</title>
-    <desc>Brianna Wu, progressive activist and former congressional candidate who has become an outspoken supporter of Israel and critic of antisemitism and anti-Israel politics on the left since October 7, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="jbs">
-    <title>A Special Look "Jean Meltzer"</title>
-    <desc>Bestselling novelist and leading advocate for Jewish joy and authentic representation, Jean Meltzer joins Teisha Bader to share her story, her passion and her book, The Eight Heartbreaks of Hanukkah.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209223000 +0000" stop="20261209230000 +0000" channel="jbs">
-    <title>Chanukah Night 6 "With Rabbi Hirsch"</title>
-    <desc>Celebrate the Sixth Night of Chanukah with JBS.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209230000 +0000" stop="20261209233000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261209233000 +0000" stop="20261210000000 +0000" channel="jbs">
-    <title>Thinking Out Loud "The Meaning of Unity"</title>
-    <desc>Micah Halpern examines the meaning of unity, distinguishing it from total agreement and focusing instead on shared values and a common set of goals.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210000000 +0000" stop="20261210003000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="jbs">
-    <title>Yeshiva University Basketball "Swarthmore College at Yeshiva University"</title>
-    <desc>The Yeshiva University Maccabees host the Swarthmore Garnet in men’s basketball action, live on JBS, with coverage made possible in part by Janet and Lior Hod and family.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210023000 +0000" stop="20261210030000 +0000" channel="jbs">
-    <title>Good Week Israel</title>
-    <desc>Good Week Israel takes a look into the stories and people that make up Israeli life.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261210030000 +0000" stop="20261210033000 +0000" channel="jbs">
-    <title>Chanukah Night 6 "With Rabbi Hirsch"</title>
-    <desc>Chanukah, which is Hebrew for “dedication,” is the Festival of Lights commemorating the victory of the Maccabees over the Syrian-Greek army and the subsequent miracle of rededicating the Holy Temple in Jerusalem and restoring its menorah, or lamp.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210033000 +0000" stop="20261210040000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210043000 +0000" stop="20261210050000 +0000" channel="jbs">
-    <title>Thinking Out Loud "The Meaning of Unity"</title>
-    <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210050000 +0000" stop="20261210060000 +0000" channel="jbs">
-    <title>L'Chayim "Helen Nash z"l"</title>
-    <desc>The author of "New Kosher Cuisine," Helen Nash z"l discusses her personal Jewish journey and why she wrote the most recent of her three kosher cookbooks.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210060000 +0000" stop="20261210063000 +0000" channel="jbs">
-    <title>Chanukah Night 6 "With Rabbi Hirsch"</title>
-    <desc>Celebrate the Sixth Night of Chanukah with JBS.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210063000 +0000" stop="20261210070000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210070000 +0000" stop="20261210080000 +0000" channel="jbs">
-    <title>Jewish 101 "Chanukah Special"</title>
-    <desc>From an adult perspective, learn the history, the story, and the celebrations of Chanukah, and why it is the quintessential expression of Jewish identity and the American principle of religious freedom. "Jewish 101" with Rabbi Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210080000 +0000" stop="20261210090000 +0000" channel="jbs">
-    <title>L'Chayim "Helen Nash z"l"</title>
-    <desc>The author of "New Kosher Cuisine," Helen Nash z"l discusses her personal Jewish journey and why she wrote the most recent of her three kosher cookbooks.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210090000 +0000" stop="20261210100000 +0000" channel="jbs">
-    <title>The Great Latke Debate</title>
-    <desc>Eating latkes can feel almost as important as lighting the menorah, but which topping is best? Debaters present oral arguments on behalf of applesauce, sour cream, ketchup and more in the Great Latke Topping Debate from Moment Magazine.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210100000 +0000" stop="20261210110000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Proverbs: The Original Self-Help"</title>
-    <desc>Dr. Erica Brown joins Justin Pines on Mishlei Every Day: 365 Gifts of Ancient Wisdom on Virtue and Vice, taking the Book of Proverbs one verse a day: why wisdom begins with awe, what Eishes Chayil teaches, and how to rise after we fall.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210110000 +0000" stop="20261210113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210113000 +0000" stop="20261210120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210120000 +0000" stop="20261210130000 +0000" channel="jbs">
-    <title>For Heaven's Sake "New Government, New Beginnings?"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi take stock of Israel’s emerging government, examining its leadership, the opposition and what could change in both foreign and domestic policy.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210130000 +0000" stop="20261210133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210133000 +0000" stop="20261210140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "The Meaning of Unity"</title>
-    <desc>Micah Halpern examines the meaning of unity, distinguishing it from total agreement and focusing instead on shared values and a common set of goals.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="jbs">
-    <title>Jewish 101 "Chanukah Special"</title>
-    <desc>From an adult perspective, learn the history, the story, and the celebrations of Chanukah, and why it is the quintessential expression of Jewish identity and the American principle of religious freedom. "Jewish 101" with Rabbi Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210150000 +0000" stop="20261210160000 +0000" channel="jbs">
-    <title>For Heaven's Sake "New Government, New Beginnings?"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi take stock of Israel’s emerging government, examining its leadership, the opposition and what could change in both foreign and domestic policy.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261210160000 +0000" stop="20261210170000 +0000" channel="jbs">
-    <title>Flame "A Chanukah Musical"</title>
-    <desc>When a family’s special shamash goes missing on the eighth night of Chanukah, they embark on a magical journey filled with familiar holiday songs, original music and family fun in this musical short from writer-director Rebecca Schoffer.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="jbs">
     <title>JBS Daily News</title>
     <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
@@ -3037,6 +2799,237 @@
   <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="jbs">
     <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
     <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223200000 +0000" channel="jbs">
+    <title>JFNA GA 2026 "Closing Plenary"</title>
+    <desc>The GA concludes with a focus on rebuilding Israel, strengthening Jewish communal life and confronting antisemitism in American politics, featuring David Axelrod, Eliana Johnson and JFNA President and CEO Eric Fingerhut.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="jbs">
+    <title>L'Chayim "Tal Keinan (Part 1)Episode Pt 1"</title>
+    <desc>Israeli financier and former IDF fighter pilot Tal Keinan, author of God Is In The Crowd, explains why he sees American Jewry on the decline and in danger of “dying in its sleep.” L’Chayim with Mark S. Golub z"l.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
+    <desc>Shai Davidai, former Columbia Business School professor, outspoken advocate against campus antisemitism and ISGAP Research Fellow, joins Jonah Platt in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261223233000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="jbs">
+    <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
+    <desc>World Jewish Relief looks at emerging and evolving humanitarian needs around the globe, and how timely support can help vulnerable communities prepare for, respond to and recover from crisis.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Courtney Platt"</title>
+    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="jbs">
+    <title>L'Chayim "Tal Keinan (Part 2)Episode Pt 2"</title>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="jbs">
+    <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
+    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="jbs">
+    <title>L'Chayim "Tal Keinan (Part 2)Episode Pt 2"</title>
+    <desc>Israeli financier and former IDF fighter pilot Tal Keinan, author of God Is In The Crowd, explains why he sees American Jewry on the decline and in danger of “dying in its sleep.” L’Chayim with Mark S. Golub z"l.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224063000 +0000" stop="20261224070000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224070000 +0000" stop="20261224080000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Courtney Platt"</title>
+    <desc>Jonah is joined by dancer, choreographer, actress and his wife and creative partner Courtney Platt, a leading advocate for disability awareness and inclusion in the arts.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="jbs">
+    <title>L'Chayim "Tal Keinan (Part 2)Episode Pt 2"</title>
+    <desc>Israeli financier and former IDF fighter pilot Tal Keinan, author of God Is In The Crowd, explains why he sees American Jewry on the decline and in danger of “dying in its sleep.” L’Chayim with Mark S. Golub z"l.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="jbs">
+    <title>Religion and Academic Success "Dr. Ilana M. Horwitz"</title>
+    <desc>Ilana M. Horwitz, Assistant Professor of Jewish Studies and Sociology at Tulane University, examines how religion can complement education with discipline, structure, and support.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
+    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="jbs">
+    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
+    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="jbs">
+    <title>Jewish 101 "Ritual Observance"</title>
+    <desc>A discussion of the importance of Ritual Observance in Judaism from a non-Orthodox perspective, and why such observance is critical to the future of the Jewish community.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="jbs">
+    <title>Totally Booked "Zibby Owens with Maria Shriver"</title>
+    <desc>Maria Shriver joins Zibby Owens for a conversation about identity, reinvention, faith, family and finding purpose, inspired by Zibby’s Between Chapters and Shriver’s poetry collection I Am Maria.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
