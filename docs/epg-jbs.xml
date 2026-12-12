@@ -3,181 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261211180000 +0000" stop="20261211190000 +0000" channel="jbs">
-    <title>For Heaven's Sake "New Government, New Beginnings?"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi take stock of Israel’s emerging government, examining its leadership, the opposition and what could change in both foreign and domestic policy.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
-    <desc>Award-winning writer, producer and comedian Raphael Bob-Waksberg, creator of BoJack Horseman and the Jewish family comedy Long Story Short, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211210000 +0000" channel="jbs">
-    <title>L'Chayim "Elie Wiesel's book After The Darkness"</title>
-    <desc>Survivor and Nobel laureate Elie Wiesel z"l discusses After The Darkness, his "sequel" to Night.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="jbs">
-    <title>In The Spotlight "Amanda Gronich and Moisés Kaufman"</title>
-    <desc>What do you do with photographs of perpetrators at leisure? Moisés Kaufman and Amanda Gronich join Abigail Pogrebin to discuss their Broadway play “Here There Are Blueberries,” a detective story about an Auschwitz photo album.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261211213000 +0000" stop="20261211220000 +0000" channel="jbs">
-    <title>Jewish Cinematheque "We Met at Grossinger’s"</title>
-    <desc>Filmmaker Paula Eiselt joins Eric Goldman to discuss We Met at Grossinger’s, her documentary exploring the famed Catskills resort, its place in Jewish American life and culture, and the vanished world of the Borscht Belt.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261211223000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261211223000 +0000" stop="20261211230000 +0000" channel="jbs">
-    <title>Chanukah Night 8 "With Rabbi Justin Pines"</title>
-    <desc>Celebrate the Eighth Night of Chanukah with JBS.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261212003000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212003000 +0000" stop="20261212013000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>Pre-recorded Orthodox Friday night Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Proverbs: The Original Self-Help"</title>
-    <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212023000 +0000" stop="20261212033000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
-    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212033000 +0000" stop="20261212043000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>JBS provides the exclusive opportunity for people to share in the Orthodox Shabbat services of the Hampton Synagogue.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212043000 +0000" stop="20261212060000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>For those unable to attend services in person, JBS provides the exclusive opportunity for people to share in the services of Central Synagogue in Manhattan, one of the leading Reform synagogues in America.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="jbs">
-    <title>Jewish 101 "Chanukah Special"</title>
-    <desc>From an adult perspective, learn the history, the story, and the celebrations of Chanukah, and why it is the quintessential expression of Jewish identity and the American principle of religious freedom. "Jewish 101" with Rabbi Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212070000 +0000" stop="20261212083000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212083000 +0000" stop="20261212093000 +0000" channel="jbs">
-    <title>Flame "A Chanukah Musical"</title>
-    <desc>When a family’s special shamash goes missing on the eighth night of Chanukah, they embark on a magical journey filled with familiar holiday songs, original music and family fun in this musical short from writer-director Rebecca Schoffer.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261212093000 +0000" stop="20261212103000 +0000" channel="jbs">
-    <title>Jake Ehrenreich Winter Concert</title>
-    <desc>In a winter holiday special, Jake Ehrenreich pays tribute to Jewish songwriters like Irving Berlin who have written some of the most famous Christmas holiday songs, including “Winter Wonderland.” With a live band, Sheldon Harnick and Charles Strouse.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="jbs">
-    <title>Millie Magid "Israel &amp; Advocacy"</title>
-    <desc>Peruvian-born American Jewish activist and philanthropist Millie Magid joins JNS Features Editor Steve Linde to share her story and discuss her longtime support for Israel and her humanitarian, medical and advocacy work.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="jbs">
-    <title>Shalom Kids "Chanukah Story"</title>
-    <desc>Jane Yolen and Heidi E.Y. Stemple, a mother-daughter writing team, read stories to children for Chanukah at the JCC in Stamford, Ct. (How Do Dinosaurs Say Happy Chanukah and Jewish Fairy Tale Feasts).</desc>
-    <rating system="MPAA">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="jbs">
-    <title>Shalom Kids "Mama Doni's Chanukah"</title>
-    <desc>Describing eight different things she would do for children she loves, Mama Doni and her band perform the original Chanukah song, "Eight."</desc>
-    <rating system="MPAA">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212133000 +0000" stop="20261212143000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Proverbs: The Original Self-Help"</title>
-    <desc>Dr. Erica Brown joins Justin Pines on Mishlei Every Day: 365 Gifts of Ancient Wisdom on Virtue and Vice, taking the Book of Proverbs one verse a day: why wisdom begins with awe, what Eishes Chayil teaches, and how to rise after we fall.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212143000 +0000" stop="20261212160000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261212160000 +0000" stop="20261212173000 +0000" channel="jbs">
     <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
     <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
@@ -340,15 +165,15 @@
     </rating>
   </programme>
   <programme start="20261213130000 +0000" stop="20261213133000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Dr. Sam Kliger"</title>
+    <desc>Dr. Sam Kliger, a sociologist, former Soviet refusenik, and longtime leader in the Russian-speaking Jewish community, joins David Harris in conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261213133000 +0000" stop="20261213140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "The Meaning of Unity"</title>
+    <desc>Micah Halpern examines the meaning of unity, distinguishing it from total agreement and focusing instead on shared values and a common set of goals.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -410,8 +235,8 @@
     </rating>
   </programme>
   <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "New Government, New Beginnings?"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi take stock of Israel’s emerging government, examining its leadership, the opposition and what could change in both foreign and domestic policy.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -424,8 +249,8 @@
     </rating>
   </programme>
   <programme start="20261213223000 +0000" stop="20261213230000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Dr. Sam Kliger"</title>
+    <desc>Dr. Sam Kliger, a sociologist, former Soviet refusenik, and longtime leader in the Russian-speaking Jewish community, joins David Harris in conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -655,7 +480,7 @@
     </rating>
   </programme>
   <programme start="20261215010000 +0000" stop="20261215013000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
     <desc>JBS original conversation series featuring Abigail Pogrebin in discussion with Jewish leaders, authors, and more.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -670,7 +495,7 @@
   </programme>
   <programme start="20261215020000 +0000" stop="20261215030000 +0000" channel="jbs">
     <title>L'Chayim "Stars of "The Marvelous Mrs. Maisel""</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -690,7 +515,7 @@
     </rating>
   </programme>
   <programme start="20261215040000 +0000" stop="20261215043000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
     <desc>JBS original conversation series featuring Abigail Pogrebin in discussion with Jewish leaders, authors, and more.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -725,8 +550,8 @@
     </rating>
   </programme>
   <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
-    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
+    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -774,8 +599,8 @@
     </rating>
   </programme>
   <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
-    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
+    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -803,7 +628,7 @@
   </programme>
   <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="jbs">
     <title>The Aleph Bet "Lesson 6Episode 6"</title>
-    <desc>Discover letters "Nun," "Kaf" and "Chet" in the Hebrew alphabet</desc>
+    <desc>Discover letters "Nun," "Kaf" and "Chet" in the Hebrew alphabet.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -816,8 +641,8 @@
     </rating>
   </programme>
   <programme start="20261215160000 +0000" stop="20261215163000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
-    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
+    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -866,7 +691,7 @@
   </programme>
   <programme start="20261215210000 +0000" stop="20261215220000 +0000" channel="jbs">
     <title>The Aleph Bet "Lesson 6Episode 6"</title>
-    <desc>Discover letters "Nun," "Kaf" and "Chet" in the Hebrew alphabet</desc>
+    <desc>Discover letters "Nun," "Kaf" and "Chet" in the Hebrew alphabet.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -893,8 +718,8 @@
     </rating>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -908,7 +733,7 @@
   </programme>
   <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="jbs">
     <title>L'Chayim "Gurock on Parkchester"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -977,8 +802,8 @@
     </rating>
   </programme>
   <programme start="20261216100000 +0000" stop="20261216103000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
-    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
+    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1040,8 +865,8 @@
     </rating>
   </programme>
   <programme start="20261216160000 +0000" stop="20261216170000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1089,8 +914,8 @@
     </rating>
   </programme>
   <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1103,8 +928,8 @@
     </rating>
   </programme>
   <programme start="20261216233000 +0000" stop="20261217000000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Islam Knows No Defeat"</title>
+    <desc>Micah Halpern discusses the concept of victory in Islam and what he describes as a reluctance to acknowledge defeat.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1117,14 +942,14 @@
     </rating>
   </programme>
   <programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Fighting Antisemitism"</title>
+    <title>The ISGAP Hour "Kara Jesella"</title>
     <desc>The ISGAP Hour is a series on antisemitism from ISGAP.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1132,13 +957,13 @@
   </programme>
   <programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="jbs">
     <title>L'Chayim "Raphael Shore"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261217030000 +0000" stop="20261217033000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
+    <title>Rabbi Hirsch "A New Beginning"</title>
     <desc>Rabbi Ammiel Hirsch is the senior rabbi of the Stephen Wise Free Synagogue in New York City.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1159,7 +984,7 @@
     </rating>
   </programme>
   <programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
+    <title>Thinking Out Loud "Islam Knows No Defeat"</title>
     <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1187,8 +1012,8 @@
     </rating>
   </programme>
   <programme start="20261217070000 +0000" stop="20261217080000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Fighting Antisemitism"</title>
-    <desc>ISGAP leaders Dr. Charles Asher Small and David Harris in conversation on fighting antisemitism.</desc>
+    <title>The ISGAP Hour "Kara Jesella"</title>
+    <desc>Kara Jesella, scholar and author of Feminist Antisemitism: An Intellectual History, joins David Harris and Shai Davidai in conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1208,8 +1033,8 @@
     </rating>
   </programme>
   <programme start="20261217093000 +0000" stop="20261217100000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1236,8 +1061,8 @@
     </rating>
   </programme>
   <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1250,8 +1075,8 @@
     </rating>
   </programme>
   <programme start="20261217133000 +0000" stop="20261217140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Islam Knows No Defeat"</title>
+    <desc>Micah Halpern discusses the concept of victory in Islam and what he describes as a reluctance to acknowledge defeat.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1264,15 +1089,15 @@
     </rating>
   </programme>
   <programme start="20261217150000 +0000" stop="20261217160000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Fighting Antisemitism"</title>
-    <desc>ISGAP leaders Dr. Charles Asher Small and David Harris in conversation on fighting antisemitism.</desc>
+    <title>The ISGAP Hour "Kara Jesella"</title>
+    <desc>Kara Jesella, scholar and author of Feminist Antisemitism: An Intellectual History, joins David Harris and Shai Davidai in conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1285,8 +1110,8 @@
     </rating>
   </programme>
   <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Islam Knows No Defeat"</title>
+    <desc>Micah Halpern discusses the concept of victory in Islam and what he describes as a reluctance to acknowledge defeat.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1306,15 +1131,15 @@
     </rating>
   </programme>
   <programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
-    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
+    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1361,30 +1186,16 @@
       <value>TV-PG</value>
     </rating>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
-    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
+  <programme start="20261218010000 +0000" stop="20261218030000 +0000" channel="jbs">
+    <title>Yeshiva University Basketball "University of Saint Joseph at Yeshiva University"</title>
+    <desc>The Yeshiva University Maccabees compete in the 2026-2027 men’s basketball season.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="jbs">
-    <title>L'Chayim "Orin Wolf"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="jbs">
-    <title>Selma Blair "Jewish Identity and Joy"</title>
-    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="jbs">
+    <title>Totally Booked "Zibby Owens with Maria Shriver"</title>
+    <desc>Totally Booked with Zibby Owens offers interviews centered around books, authors and story creators.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1397,10 +1208,10 @@
     </rating>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="jbs">
-    <title>L'Chayim "Orin Wolf"</title>
-    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <title>L'Chayim "Foodie Gil Hovav"</title>
+    <desc>Israeli celebrity chef, culinary journalist, author and TV personality Gil Hovav discusses his Jerusalem family background and his work in Israeli culinary arts and media.</desc>
     <rating system="MPAA">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
   </programme>
   <programme start="20261218060000 +0000" stop="20261218063000 +0000" channel="jbs">
@@ -1425,10 +1236,10 @@
     </rating>
   </programme>
   <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="jbs">
-    <title>L'Chayim "Orin Wolf"</title>
-    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <title>L'Chayim "Foodie Gil Hovav"</title>
+    <desc>Israeli celebrity chef, culinary journalist, author and TV personality Gil Hovav discusses his Jerusalem family background and his work in Israeli culinary arts and media.</desc>
     <rating system="MPAA">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
   </programme>
   <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="jbs">
@@ -1446,8 +1257,8 @@
     </rating>
   </programme>
   <programme start="20261218103000 +0000" stop="20261218110000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Islam Knows No Defeat"</title>
+    <desc>Micah Halpern discusses the concept of victory in Islam and what he describes as a reluctance to acknowledge defeat.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1467,8 +1278,8 @@
     </rating>
   </programme>
   <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Fighting Antisemitism"</title>
-    <desc>ISGAP leaders Dr. Charles Asher Small and David Harris in conversation on fighting antisemitism.</desc>
+    <title>The ISGAP Hour "Kara Jesella"</title>
+    <desc>Kara Jesella, scholar and author of Feminist Antisemitism: An Intellectual History, joins David Harris and Shai Davidai in conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1523,8 +1334,8 @@
     </rating>
   </programme>
   <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1537,22 +1348,22 @@
     </rating>
   </programme>
   <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="jbs">
-    <title>L'Chayim "Orin Wolf"</title>
-    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <title>L'Chayim "Foodie Gil Hovav"</title>
+    <desc>Israeli celebrity chef, culinary journalist, author and TV personality Gil Hovav discusses his Jerusalem family background and his work in Israeli culinary arts and media.</desc>
     <rating system="MPAA">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
   </programme>
   <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
-    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
+    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1628,8 +1439,8 @@
     </rating>
   </programme>
   <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1733,22 +1544,22 @@
     </rating>
   </programme>
   <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="jbs">
-    <title>L'Chayim "Orin Wolf"</title>
-    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <title>L'Chayim "Stars of "The Marvelous Mrs. Maisel""</title>
+    <desc>Conversations with cast members from Amy Sherman-Palladino's hit Amazon series “The Marvelous Mrs. Maisel,” including Rachel Brosnahan (Marvelous Mrs. Maisel), Alex Borstein (Susie), Michael Zegen (Joel) and Marin Hinkle (Rose).</desc>
     <rating system="MPAA">
-      <value>TV-PG</value>
+      <value>TV-G</value>
     </rating>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="jbs">
-    <title>In The Spotlight "Ahmed Fouad Alkhatib"</title>
-    <desc>Ahmed Fouad Alkhatib, a Palestinian-American writer, activist, and Middle East analyst joins Abigail Pogrebin in conversation.</desc>
+    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
+    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1761,7 +1572,7 @@
     </rating>
   </programme>
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Fighting Antisemitism"</title>
+    <title>The ISGAP Hour "Kara Jesella"</title>
     <desc>The ISGAP Hour is a series on antisemitism from ISGAP.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -3009,6 +2820,167 @@
   <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="jbs">
     <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
     <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225213000 +0000" channel="jbs">
+    <title>L'Chayim "Composer Rob Mathes"</title>
+    <desc>Grammy Award Winning composer/arranger/conductor/singer Rob Mathes discusses his musical journey, his writing Chanukah songs for his annual Holiday Concert at SUNY Purchase, and sings “Light In The Window” with his daughter Sarah.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="jbs">
+    <title>In The Spotlight "Rabbi Noa Kushner on Pretend You Believe"</title>
+    <desc>Her synagogue competes with Burning Man. Rabbi Noa Kushner joins Abigail Pogrebin on "Pretend You Believe," doing Jewish in San Francisco, and the one question she refused to answer in her own book.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="jbs">
+    <title>Torah Parsha "Vayechi"</title>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <rating system="MPAA">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226003000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226013000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>Pre-recorded Orthodox Friday night Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226023000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
+    <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226043000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>JBS provides the exclusive opportunity for people to share in the Orthodox Shabbat services of the Hampton Synagogue.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226043000 +0000" stop="20261226060000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>For those unable to attend services in person, JBS provides the exclusive opportunity for people to share in the services of Central Synagogue in Manhattan, one of the leading Reform synagogues in America.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="jbs">
+    <title>Jewish 101 "Ritual Observance"</title>
+    <desc>A discussion of the importance of Ritual Observance in Judaism from a non-Orthodox perspective, and why such observance is critical to the future of the Jewish community.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226070000 +0000" stop="20261226083000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="jbs">
+    <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
+    <desc>World Jewish Relief looks at emerging and evolving humanitarian needs around the globe, and how timely support can help vulnerable communities prepare for, respond to and recover from crisis.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226090000 +0000" stop="20261226110000 +0000" channel="jbs">
+    <title>JFNA GA 2026 "Closing Plenary"</title>
+    <desc>The GA concludes with a focus on rebuilding Israel, strengthening Jewish communal life and confronting antisemitism in American politics, featuring David Axelrod, Eliana Johnson and JFNA President and CEO Eric Fingerhut.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="jbs">
+    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
+    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="jbs">
+    <title>Shalom Kids "Story of David"</title>
+    <desc>Illustrated tale of shepherd boy David who takes on the mighty Goliath.</desc>
+    <rating system="MPAA">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="jbs">
+    <title>Shalom Kids "Sammy Spider in Israel"</title>
+    <desc>Illustrated tale of Sammy Spider's First Trip to Israel, written by Sylvia A. Rouss, with pictures by Katherine Janus Kahn. A children's book from Kar-Ben Publishing read by Ruth Golub z"l.</desc>
+    <rating system="MPAA">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226133000 +0000" stop="20261226143000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
+    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226143000 +0000" stop="20261226160000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226160000 +0000" stop="20261226173000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
