@@ -3,202 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261212160000 +0000" stop="20261212173000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212173000 +0000" stop="20261212180000 +0000" channel="jbs">
-    <title>Torah Parsha "Miketz"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212193000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212193000 +0000" stop="20261212210000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261212220000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Proverbs: The Original Self-Help"</title>
-    <desc>Dr. Erica Brown joins Justin Pines on Mishlei Every Day: 365 Gifts of Ancient Wisdom on Virtue and Vice, taking the Book of Proverbs one verse a day: why wisdom begins with awe, what Eishes Chayil teaches, and how to rise after we fall.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261212230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "New Government, New Beginnings?"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi take stock of Israel’s emerging government, examining its leadership, the opposition and what could change in both foreign and domestic policy.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261213000000 +0000" channel="jbs">
-    <title>L'Chayim "Noa"</title>
-    <desc>Israel's leading international concert and recording artist, Noa, discusses her Yemenite roots and her musical style influenced by Paul Simon, Joni Mitchell and Leonard Cohen of the 1960s.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="jbs">
-    <title>In The Spotlight "Amanda Gronich and Moisés Kaufman"</title>
-    <desc>What do you do with photographs of perpetrators at leisure? Moisés Kaufman and Amanda Gronich join Abigail Pogrebin to discuss their Broadway play “Here There Are Blueberries,” a detective story about an Auschwitz photo album.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="jbs">
-    <title>Jewish Cinematheque "We Met at Grossinger’s"</title>
-    <desc>Series with Jewish Cinema Scholar Eric Goldman.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213013000 +0000" stop="20261213023000 +0000" channel="jbs">
-    <title>Jewish America at 250 "Values, Vision and the Next Era"</title>
-    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213023000 +0000" stop="20261213030000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Marisa Renee Lee"</title>
-    <desc>Totally Booked with Zibby Owens offers interviews centered around books, authors and story creators.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213030000 +0000" stop="20261213040000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
-    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="jbs">
-    <title>JFNA GA 2026 "Opening Plenary"</title>
-    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213070000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
-    <desc>Award-winning writer, producer and comedian Raphael Bob-Waksberg, creator of BoJack Horseman and the Jewish family comedy Long Story Short, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213070000 +0000" stop="20261213080000 +0000" channel="jbs">
-    <title>Robert Siegel "What's Next in Washington 2027"</title>
-    <desc>Robert Siegel is joined by NPR’s Tamara Keith, Columbia Business School’s Abby Joseph Cohen and political scholar Norm Ornstein for a panel discussion on the political landscape ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213083000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Marisa Renee Lee"</title>
-    <desc>Marisa Renee Lee joins Zibby Owens to discuss Waiting for Dawn: Living with Uncertainty, her account of long Covid and loss, and a guide to healing, rediscovering your worth and finding a way through dark periods.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213083000 +0000" stop="20261213090000 +0000" channel="jbs">
-    <title>A Special Look "Cantors’ Thanksgiving Concert"</title>
-    <desc>Cantor Netanel Hershtik of The Hampton Synagogue and Cantor Dan Mutlu of Central Synagogue join Teisha Bader ahead of their first-time appearance together at the 31st annual Hampton Synagogue Thanksgiving Weekend Concert.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213090000 +0000" stop="20261213093000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Marisa Renee Lee"</title>
-    <desc>Marisa Renee Lee joins Zibby Owens to discuss Waiting for Dawn: Living with Uncertainty, her account of long Covid and loss, and a guide to healing, rediscovering your worth and finding a way through dark periods.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213093000 +0000" stop="20261213110000 +0000" channel="jbs">
-    <title>75th National Jewish Book Awards "75th National Jewish Book Awards"</title>
-    <desc>Jewish Book Council celebrates the winners of the 75th National Jewish Book Awards with remarks from honorees, special guests and host Jonah Platt, in a gala supporting its mission to enrich and strengthen the community through literature.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213110000 +0000" stop="20261213113000 +0000" channel="jbs">
-    <title>Jewish Cinematheque "We Met at Grossinger’s"</title>
-    <desc>Filmmaker Paula Eiselt joins Eric Goldman to discuss We Met at Grossinger’s, her documentary exploring the famed Catskills resort, its place in Jewish American life and culture, and the vanished world of the Borscht Belt.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213113000 +0000" stop="20261213120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213130000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
-    <desc>Award-winning writer, producer and comedian Raphael Bob-Waksberg, creator of BoJack Horseman and the Jewish family comedy Long Story Short, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213130000 +0000" stop="20261213133000 +0000" channel="jbs">
-    <title>Defending Israel "Dr. Sam Kliger"</title>
-    <desc>Dr. Sam Kliger, a sociologist, former Soviet refusenik, and longtime leader in the Russian-speaking Jewish community, joins David Harris in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213133000 +0000" stop="20261213140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "The Meaning of Unity"</title>
-    <desc>Micah Halpern examines the meaning of unity, distinguishing it from total agreement and focusing instead on shared values and a common set of goals.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213143000 +0000" channel="jbs">
-    <title>Talmud Study "By Your Own Admission"</title>
-    <desc>"By Your Own Admission," based on Gittin 40b, is a Talmud lesson led by Rabbi Mordechai Becher in the "Dimensions of the Daf" series. A JBS original series on Jewish learning.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213143000 +0000" stop="20261213150000 +0000" channel="jbs">
-    <title>Talmud Study "Let the Sun Shine In"</title>
-    <desc>How the Talmud encourages us to enjoy life and the world.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="jbs">
-    <title>Does Faith Unite or Divide Us?</title>
-    <desc>Scott Shay (In Good Faith) leads a discussion about the pros and cons of “faith” with Rabbi Angela Buchdahl, Rabbi Elliot Cosgrove and Rabbi Chaim Steinmetz. A program of The Jewish Week &amp; Union College-Jewish Institute of Religion at HUC-JIR in NYC.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="jbs">
     <title>Totally Booked "Zibby Owens with Emma Heming Willis, Cleo Wade and Tess Sanchez"</title>
     <desc>Bestselling authors Emma Heming Willis, Cleo Wade and Tess Sanchez join Zibby Owens for a conversation about unexpected pivots, resilience and hope.</desc>
@@ -2981,6 +2785,90 @@
   <programme start="20261226160000 +0000" stop="20261226173000 +0000" channel="jbs">
     <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
     <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="jbs">
+    <title>Torah Parsha "Vayechi"</title>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <rating system="MPAA">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Shabbat Morning Services from the Reform Movement’s Central Synagogue of New York City.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261226210000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>Pre-recorded Orthodox Saturday morning Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
+    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="jbs">
+    <title>L'Chayim "Abigail Pogrebin"</title>
+    <desc>Author Abigail Pogrebin (“Stars of David”) discusses what she learned about Judaism during her year-long journey observing all 18 holidays on the Jewish calendar (“My Jewish Year”); and reflects on American Jewish life today.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="jbs">
+    <title>In The Spotlight "Rabbi Noa Kushner on Pretend You Believe"</title>
+    <desc>Her synagogue competes with Burning Man. Rabbi Noa Kushner joins Abigail Pogrebin on "Pretend You Believe," doing Jewish in San Francisco, and the one question she refused to answer in her own book.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="jbs">
+    <title>JFNA GA 2026 "Closing Plenary"</title>
+    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="jbs">
+    <title>Totally Booked "Zibby Owens with Sarah Mlynowski"</title>
+    <desc>Totally Booked with Zibby Owens offers interviews centered around books, authors and story creators.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="jbs">
+    <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
+    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
