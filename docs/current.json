@@ -3,39 +3,39 @@
     "name": "Daystar",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "Love a Child",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "Dr. David Jeremiah",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   },
   "arirang": {
     "name": "Arirang",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "SmartBiz Accelerators",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "K-Arts Artists",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T22:50:00+00:00"
     }
   },
   "weathernation": {
     "name": "WeatherNation",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T17:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T21:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
       "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T21:00:00+00:00"
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-16T01:00:00+00:00"
     }
   },
   "realamericasvoice": {
@@ -47,78 +47,78 @@
     "name": "QVC",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
-      "title": "Susan Graver Style",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T20:00:00+00:00"
+      "title": "Jane's Holiday Party -- Gifts -- 40th Anniversary",
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-16T01:00:00+00:00"
     }
   },
   "hsn": {
     "name": "HSN",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
-      "title": "Connie Craig Carroll Jewelry Collection -- All On Sale",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T20:00:00+00:00"
+      "title": "Holiday Every Way! With Suzanne",
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-16T00:00:00+00:00"
     }
   },
   "nhkworld": {
     "name": "NHK World-Japan",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:28:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "Direct Talk",
-      "start": "2026-12-14T18:28:00+00:00",
-      "end": "2026-12-14T18:43:00+00:00"
+      "title": "Dining with the Chef",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   },
   "buzzr": {
     "name": "Buzzr",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
-      "title": "Family Feud Favorites",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "Match Game",
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-15T23:30:00+00:00"
     }
   },
   "byutv": {
     "name": "BYUtv",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:50:00+00:00"
     },
     "next": {
-      "title": "The Wizard of Paws",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "Heartland",
+      "start": "2026-12-15T22:50:00+00:00",
+      "end": "2026-12-15T23:33:00+00:00"
     }
   },
   "ewtn": {
     "name": "EWTN",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T17:00:00+00:00",
-      "end": "2026-12-14T18:15:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "Art of Faith With Fr. Patrick Van Der Vorst",
-      "start": "2026-12-14T18:15:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "title": "Armed With Faith",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   },
   "rightnowtv": {
@@ -130,26 +130,26 @@
     "name": "Classic Arts Showcase",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T15:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T19:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
       "title": "Classic Arts Showcase",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T23:00:00+00:00"
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-16T03:00:00+00:00"
     }
   },
   "nrbtv": {
     "name": "NRB TV",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
-      "title": "Financial Issues with Mark Minnella",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T19:30:00+00:00"
+      "title": "Road Trip to Truth",
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-15T23:30:00+00:00"
     }
   },
   "smtv": {
@@ -161,13 +161,13 @@
     "name": "Impact",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "End-Time Insights",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "Victory Christian Church",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   },
   "tvriworld": {
@@ -179,26 +179,26 @@
     "name": "NOST",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T17:00:00+00:00",
-      "end": "2026-12-14T19:45:00+00:00"
+      "start": "2026-12-15T22:05:00+00:00",
+      "end": "2026-12-15T23:41:00+00:00"
     },
     "next": {
-      "title": "Earth vs. the Flying Saucers",
-      "start": "2026-12-14T19:45:00+00:00",
-      "end": "2026-12-14T21:16:00+00:00"
+      "title": "Sherlock Holmes in Washington",
+      "start": "2026-12-15T23:41:00+00:00",
+      "end": "2026-12-16T01:00:00+00:00"
     }
   },
   "faithworld": {
     "name": "Faith World TV",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "Tree of Life",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "Impact Gospel Centre",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   },
   "bctv": {
@@ -210,26 +210,26 @@
     "name": "Create",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "Fons & Porter's Love of Quilting",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "Joseph Rosendo's Steppin' Out",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   },
   "world": {
     "name": "World Channel",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "The Open Mind",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "BBC World News America",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   },
   "skyweather": {
@@ -241,65 +241,65 @@
     "name": "ROAR",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
-      "title": "Weakest Link",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T20:00:00+00:00"
+      "title": "America's Funniest Home Videos",
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-16T00:00:00+00:00"
     }
   },
   "thenest": {
     "name": "The Nest",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
-      "title": "Cajun Pawn Stars",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "Hoarders",
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-16T00:00:00+00:00"
     }
   },
   "comet": {
     "name": "Comet",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-16T00:00:00+00:00"
     },
     "next": {
-      "title": "The Librarians",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T20:00:00+00:00"
+      "title": "Grimm",
+      "start": "2026-12-16T00:00:00+00:00",
+      "end": "2026-12-16T01:00:00+00:00"
     }
   },
   "charge": {
     "name": "Charge!",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     },
     "next": {
-      "title": "CSI: Miami",
-      "start": "2026-12-14T19:00:00+00:00",
-      "end": "2026-12-14T20:00:00+00:00"
+      "title": "Criminal Minds",
+      "start": "2026-12-15T23:00:00+00:00",
+      "end": "2026-12-16T00:00:00+00:00"
     }
   },
   "jltv": {
     "name": "JLTV",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-14T18:00:00+00:00",
-      "end": "2026-12-14T18:30:00+00:00"
+      "start": "2026-12-15T22:00:00+00:00",
+      "end": "2026-12-15T22:30:00+00:00"
     },
     "next": {
-      "title": "The Goldbergs",
-      "start": "2026-12-14T18:30:00+00:00",
-      "end": "2026-12-14T19:00:00+00:00"
+      "title": "International Fellowship of Christians and Jews",
+      "start": "2026-12-15T22:30:00+00:00",
+      "end": "2026-12-15T23:00:00+00:00"
     }
   }
 }
