@@ -3,209 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="jbs">
-    <title>L'Chayim "Foodie Gil Hovav"</title>
-    <desc>Israeli celebrity chef, culinary journalist, author and TV personality Gil Hovav discusses his Jerusalem family background and his work in Israeli culinary arts and media.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Maria Shriver"</title>
-    <desc>Maria Shriver joins Zibby Owens for a conversation about identity, reinvention, faith, family and finding purpose, inspired by Zibby’s Between Chapters and Shriver’s poetry collection I Am Maria.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218100000 +0000" stop="20261218103000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218103000 +0000" stop="20261218110000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Islam Knows No Defeat"</title>
-    <desc>Micah Halpern discusses the concept of victory in Islam and what he describes as a reluctance to acknowledge defeat.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218113000 +0000" stop="20261218120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Kara Jesella"</title>
-    <desc>Kara Jesella, scholar and author of Feminist Antisemitism: An Intellectual History, joins David Harris and Shai Davidai in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Tanya Zuckerbrot: Pain &amp; Purpose"</title>
-    <desc>Tanya Zuckerbrot, the dietitian behind the F-Factor high-fiber diet, shares how she built her company, survived a relentless online campaign, found her way back to faith, and why she stands up for Israel and the Jewish people.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
-    <desc>Shai Davidai, former Columbia Business School professor, outspoken advocate against campus antisemitism and ISGAP Research Fellow, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Maria Shriver"</title>
-    <desc>Maria Shriver joins Zibby Owens for a conversation about identity, reinvention, faith, family and finding purpose, inspired by Zibby’s Between Chapters and Shriver’s poetry collection I Am Maria.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="jbs">
-    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
-    <desc>Donniel Hartman and Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel and the Diaspora and asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
-    <desc>Shai Davidai, former Columbia Business School professor, outspoken advocate against campus antisemitism and ISGAP Research Fellow, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="jbs">
-    <title>L'Chayim "Foodie Gil Hovav"</title>
-    <desc>Israeli celebrity chef, culinary journalist, author and TV personality Gil Hovav discusses his Jerusalem family background and his work in Israeli culinary arts and media.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="jbs">
-    <title>In The Spotlight "Hamas and Its Two Million Hostages"</title>
-    <desc>Writer Ahmed Fouad Alkhatib joins Abigail Pogrebin to discuss his new book, October 7th, the 34 relatives he lost in Gaza, anti-Zionism as a dead end, and rebuilding Gaza after Hamas.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "A New Beginning"</title>
-    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218220000 +0000" stop="20261218223000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="jbs">
-    <title>Torah Parsha "Vayigash"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261219003000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261219003000 +0000" stop="20261219013000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>Pre-recorded Orthodox Friday night Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219023000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Tanya Zuckerbrot: Pain &amp; Purpose"</title>
-    <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261219023000 +0000" stop="20261219033000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
-    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219043000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>JBS provides the exclusive opportunity for people to share in the Orthodox Shabbat services of the Hampton Synagogue.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219060000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>For those unable to attend services in person, JBS provides the exclusive opportunity for people to share in the services of Central Synagogue in Manhattan, one of the leading Reform synagogues in America.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="jbs">
-    <title>Jewish 101 "Complete Jew"</title>
-    <desc>The study of Jewish ritual observance and the relationship between ritual observance and Jewish ethics, and why being a "lovely person" does not constitute a "complete Jew."</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219083000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="jbs">
     <title>Rabbi Hirsch "A New Beginning"</title>
     <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
@@ -403,8 +200,8 @@
     </rating>
   </programme>
   <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -424,15 +221,15 @@
     </rating>
   </programme>
   <programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "David Harris with Hillel Neuer"</title>
+    <desc>UN Watch Executive Director Hillel Neuer joins David Harris to discuss its report claiming 800 UNRWA graduates became terrorists, his criticism of Guterres’s tenure, and Amnesty and Nobel Prize recipients he considers anti-Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Islam Knows No Defeat"</title>
+    <desc>Micah Halpern discusses the concept of victory in Islam and what he describes as a reluctance to acknowledge defeat.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -446,7 +243,7 @@
   </programme>
   <programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="jbs">
     <title>Talmud Study "On Treating Gentiles"</title>
-    <desc>Rabbi Mordechai Becher (Senior Lecturer, Gateways) discusses what the Torah, Talmud, and various rabbinical sources teach about the relationship between Jews and Gentiles and the Jews' responsibility to other peoples of the world. Dimensions of the Daf.</desc>
+    <desc>Rabbi Mordechai Becher (Senior Lecturer, Gateways) discusses what the Torah, Talmud, and various rabbinical sources teach about the relationship between Jews and Gentiles and the Jews' responsibility to other peoples of the world.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -473,8 +270,8 @@
     </rating>
   </programme>
   <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -494,8 +291,8 @@
     </rating>
   </programme>
   <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The Battle Over the Word Zionism"</title>
+    <desc>Donniel Hartman &amp; Yossi Klein Halevi dissect the Jewish debate over the term Zionism, examining its different meanings in Israel &amp; the Diaspora &amp; asking what it would take for Zionism to become not only defensible but inspiring again for world Jewry.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -508,8 +305,8 @@
     </rating>
   </programme>
   <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "David Harris with Hillel Neuer"</title>
+    <desc>UN Watch Executive Director Hillel Neuer joins David Harris to discuss its report claiming 800 UNRWA graduates became terrorists, his criticism of Guterres’s tenure, and Amnesty and Nobel Prize recipients he considers anti-Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -557,8 +354,8 @@
     </rating>
   </programme>
   <programme start="20261221060000 +0000" stop="20261221063000 +0000" channel="jbs">
-    <title>Rabbi Hirsch "Weekly Sermon"</title>
-    <desc>Rabbi Ammiel Hirsch delivers a sermon to his congregation of the Stephen Wise Free Synagogue in New York City.</desc>
+    <title>Rabbi Hirsch "A New Beginning"</title>
+    <desc>Rabbi Ammiel Hirsch reflects on a new chapter in Israeli leadership, urging Jews to stand firm in the face of anti-Zionism, reaffirm their connection to Israel, and celebrate the enduring miracle of Jewish communal resilience and self-determination.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -593,7 +390,7 @@
   </programme>
   <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="jbs">
     <title>Talmud Study "On Treating Gentiles"</title>
-    <desc>Rabbi Mordechai Becher (Senior Lecturer, Gateways) discusses what the Torah, Talmud, and various rabbinical sources teach about the relationship between Jews and Gentiles and the Jews' responsibility to other peoples of the world. Dimensions of the Daf.</desc>
+    <desc>Rabbi Mordechai Becher (Senior Lecturer, Gateways) discusses what the Torah, Talmud, and various rabbinical sources teach about the relationship between Jews and Gentiles and the Jews' responsibility to other peoples of the world.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -747,7 +544,7 @@
   </programme>
   <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="jbs">
     <title>L'Chayim "Abigail Pogrebin"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -970,14 +767,14 @@
     </rating>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
     <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -985,7 +782,7 @@
   </programme>
   <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="jbs">
     <title>L'Chayim "Tal Keinan (Part 1)Episode Pt 1"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1005,7 +802,7 @@
     </rating>
   </programme>
   <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
     <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1033,8 +830,8 @@
     </rating>
   </programme>
   <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1047,8 +844,8 @@
     </rating>
   </programme>
   <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1110,15 +907,15 @@
     </rating>
   </programme>
   <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1159,8 +956,8 @@
     </rating>
   </programme>
   <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1173,8 +970,8 @@
     </rating>
   </programme>
   <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Holiday Music and Jews"</title>
+    <desc>Micah Halpern examines the Jewish influence on holiday music, discussing why these familiar melodies resonate with Jewish listeners.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1188,7 +985,7 @@
   </programme>
   <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="jbs">
     <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
-    <desc>World Jewish Relief looks at emerging and evolving humanitarian needs around the globe, and how timely support can help vulnerable communities prepare for, respond to and recover from crisis.</desc>
+    <desc>World Jewish Relief highlights the power of anticipatory action, spotlighting its preparations for another brutal winter in Ukraine and efforts to mitigate climate-related crises in the Philippines and Kenya, with reflections from Rabbi David Wolpe.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1202,7 +999,7 @@
   </programme>
   <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="jbs">
     <title>L'Chayim "Tal Keinan (Part 2)Episode Pt 2"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1229,7 +1026,7 @@
     </rating>
   </programme>
   <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
+    <title>Thinking Out Loud "Holiday Music and Jews"</title>
     <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1278,8 +1075,8 @@
     </rating>
   </programme>
   <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1299,8 +1096,8 @@
     </rating>
   </programme>
   <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1313,8 +1110,8 @@
     </rating>
   </programme>
   <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Holiday Music and Jews"</title>
+    <desc>Micah Halpern examines the Jewish influence on holiday music, discussing why these familiar melodies resonate with Jewish listeners.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1327,8 +1124,8 @@
     </rating>
   </programme>
   <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1348,8 +1145,8 @@
     </rating>
   </programme>
   <programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Holiday Music and Jews"</title>
+    <desc>Micah Halpern examines the Jewish influence on holiday music, discussing why these familiar melodies resonate with Jewish listeners.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1397,15 +1194,15 @@
     </rating>
   </programme>
   <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1432,7 +1229,7 @@
     </rating>
   </programme>
   <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1440,20 +1237,20 @@
   </programme>
   <programme start="20261225020000 +0000" stop="20261225033000 +0000" channel="jbs">
     <title>L'Chayim "Composer Rob Mathes"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1461,28 +1258,28 @@
   </programme>
   <programme start="20261225050000 +0000" stop="20261225063000 +0000" channel="jbs">
     <title>L'Chayim "Composer Rob Mathes"</title>
-    <desc>Grammy Award Winning composer/arranger/conductor/singer Rob Mathes discusses his musical journey, his writing Chanukah songs for his annual Holiday Concert at SUNY Purchase, and sings “Light In The Window” with his daughter Sarah.</desc>
+    <desc>Grammy Award-winning composer/arranger/conductor/singer Rob Mathes discusses his musical journey, his writing Chanukah songs for his annual Holiday Concert at SUNY Purchase, and sings “Light In The Window” with his daughter Sarah.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225063000 +0000" stop="20261225070000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225093000 +0000" channel="jbs">
     <title>L'Chayim "Composer Rob Mathes"</title>
-    <desc>Grammy Award Winning composer/arranger/conductor/singer Rob Mathes discusses his musical journey, his writing Chanukah songs for his annual Holiday Concert at SUNY Purchase, and sings “Light In The Window” with his daughter Sarah.</desc>
+    <desc>Grammy Award-winning composer/arranger/conductor/singer Rob Mathes discusses his musical journey, his writing Chanukah songs for his annual Holiday Concert at SUNY Purchase, and sings “Light In The Window” with his daughter Sarah.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1502,15 +1299,15 @@
     </rating>
   </programme>
   <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Holiday Music and Jews"</title>
+    <desc>Micah Halpern examines the Jewish influence on holiday music, discussing why these familiar melodies resonate with Jewish listeners.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1530,8 +1327,8 @@
     </rating>
   </programme>
   <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1544,15 +1341,15 @@
     </rating>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1572,8 +1369,8 @@
     </rating>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1586,22 +1383,22 @@
     </rating>
   </programme>
   <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225200000 +0000" stop="20261225213000 +0000" channel="jbs">
     <title>L'Chayim "Composer Rob Mathes"</title>
-    <desc>Grammy Award Winning composer/arranger/conductor/singer Rob Mathes discusses his musical journey, his writing Chanukah songs for his annual Holiday Concert at SUNY Purchase, and sings “Light In The Window” with his daughter Sarah.</desc>
+    <desc>Grammy Award-winning composer/arranger/conductor/singer Rob Mathes discusses his musical journey, his writing Chanukah songs for his annual Holiday Concert at SUNY Purchase, and sings “Light In The Window” with his daughter Sarah.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1614,15 +1411,15 @@
     </rating>
   </programme>
   <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="jbs">
     <title>Torah Parsha "Vayechi"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z"l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -1642,14 +1439,14 @@
     </rating>
   </programme>
   <programme start="20261226013000 +0000" stop="20261226023000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
     <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1685,7 +1482,7 @@
   </programme>
   <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="jbs">
     <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
-    <desc>World Jewish Relief looks at emerging and evolving humanitarian needs around the globe, and how timely support can help vulnerable communities prepare for, respond to and recover from crisis.</desc>
+    <desc>World Jewish Relief highlights the power of anticipatory action, spotlighting its preparations for another brutal winter in Ukraine and efforts to mitigate climate-related crises in the Philippines and Kenya, with reflections from Rabbi David Wolpe.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1698,8 +1495,8 @@
     </rating>
   </programme>
   <programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1726,15 +1523,15 @@
     </rating>
   </programme>
   <programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <title>ILTV Israel News</title>
+    <desc>JBS presents ILTV English Language News from Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261226133000 +0000" stop="20261226143000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1755,7 +1552,7 @@
   </programme>
   <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="jbs">
     <title>Torah Parsha "Vayechi"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z"l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -1775,15 +1572,15 @@
     </rating>
   </programme>
   <programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1817,7 +1614,7 @@
     </rating>
   </programme>
   <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
