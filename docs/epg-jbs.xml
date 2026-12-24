@@ -3,230 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="jbs">
-    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
-    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Noa Kushner on Pretend You Believe"</title>
-    <desc>Her synagogue competes with Burning Man. Rabbi Noa Kushner joins Abigail Pogrebin on "Pretend You Believe," doing Jewish in San Francisco, and the one question she refused to answer in her own book.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="jbs">
-    <title>Jewish Cinematheque "Filmmaker Jonathan Dekel"</title>
-    <desc>Ophir-winning filmmaker Jonathan Dekel joins Eric Goldman to discuss Checkout, his darkly comic Mossad satire inspired by his own experience in Israeli intelligence, and the extraordinary journey of bringing his first feature film to the screen.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223113000 +0000" stop="20261223120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="jbs">
-    <title>JL Minute "News and Analysis of Weekly Events in Israel"</title>
-    <desc>JNS Bureau Chief Alex Traiman and journalist Josh Hasten break down the week’s events in Israel, offering clear, timely news and analysis on The Jerusalem Minute.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="jbs">
-    <title>ILTV Insider</title>
-    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
-    <desc>Shai Davidai, former Columbia Business School professor, outspoken advocate against campus antisemitism and ISGAP Research Fellow, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
-    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="jbs">
-    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
-    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="jbs">
-    <title>ILTV Insider</title>
-    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223180000 +0000" stop="20261223200000 +0000" channel="jbs">
-    <title>JFNA GA 2026 "Closing Plenary"</title>
-    <desc>The GA concludes with a focus on rebuilding Israel, strengthening Jewish communal life and confronting antisemitism in American politics, featuring David Axelrod, Eliana Johnson and JFNA President and CEO Eric Fingerhut.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="jbs">
-    <title>L'Chayim "Tal Keinan (Part 1)Episode Pt 1"</title>
-    <desc>Israeli financier and former IDF fighter pilot Tal Keinan, author of God Is In The Crowd, explains why he sees American Jewry on the decline and in danger of “dying in its sleep.” L’Chayim with Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
-    <desc>Shai Davidai, former Columbia Business School professor, outspoken advocate against campus antisemitism and ISGAP Research Fellow, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
-    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223230000 +0000" stop="20261223233000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Holiday Music and Jews"</title>
-    <desc>Micah Halpern examines the Jewish influence on holiday music, discussing why these familiar melodies resonate with Jewish listeners.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="jbs">
-    <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
-    <desc>World Jewish Relief highlights the power of anticipatory action, spotlighting its preparations for another brutal winter in Ukraine and efforts to mitigate climate-related crises in the Philippines and Kenya, with reflections from Rabbi David Wolpe.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Courtney Platt"</title>
-    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="jbs">
-    <title>L'Chayim "Tal Keinan (Part 2)Episode Pt 2"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="jbs">
-    <title>Humanity &amp; Hope "Global Heat Map - Winter 2026"</title>
-    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Holiday Music and Jews"</title>
-    <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="jbs">
-    <title>L'Chayim "Tal Keinan (Part 2)Episode Pt 2"</title>
-    <desc>Israeli financier and former IDF fighter pilot Tal Keinan, author of God Is In The Crowd, explains why he sees American Jewry on the decline and in danger of “dying in its sleep.” L’Chayim with Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="jbs">
-    <title>ILTV Insider</title>
-    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224063000 +0000" stop="20261224070000 +0000" channel="jbs">
-    <title>JBS Daily News</title>
-    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224080000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Courtney Platt"</title>
-    <desc>Jonah is joined by dancer, choreographer, actress and his wife and creative partner Courtney Platt, a leading advocate for disability awareness and inclusion in the arts.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="jbs">
-    <title>L'Chayim "Tal Keinan (Part 2)Episode Pt 2"</title>
-    <desc>Israeli financier and former IDF fighter pilot Tal Keinan, author of God Is In The Crowd, explains why he sees American Jewry on the decline and in danger of “dying in its sleep.” L’Chayim with Mark S. Golub z"l.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="jbs">
     <title>Religion and Academic Success "Dr. Ilana M. Horwitz"</title>
     <desc>Ilana M. Horwitz, Assistant Professor of Jewish Studies and Sociology at Tulane University, examines how religion can complement education with discipline, structure, and support.</desc>
@@ -809,8 +585,8 @@
     </rating>
   </programme>
   <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -844,22 +620,22 @@
     </rating>
   </programme>
   <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Abraham Hamra"</title>
+    <desc>Abraham Hamra, a Jewish American born in Syria, discusses the ethnic cleansing of Syria’s ancient Jewish community and questions what he sees as Western naïveté about the country.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Holiday Music and Jews"</title>
+    <desc>Micah Halpern examines the Jewish influence on holiday music, discussing why these familiar melodies resonate with Jewish listeners.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -928,8 +704,8 @@
     </rating>
   </programme>
   <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "The New Israeli Government: Navigating a Minefield"</title>
+    <desc>In their first conversation since Eisenkot took office, Donniel Hartman and Yossi Klein Halevi explore the tensions between political compromise and the hope for a renewed vision of Zionism under Israel’s new government.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -942,8 +718,8 @@
     </rating>
   </programme>
   <programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Abraham Hamra"</title>
+    <desc>Abraham Hamra, a Jewish American born in Syria, discusses the ethnic cleansing of Syria’s ancient Jewish community and questions what he sees as Western naïveté about the country.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1033,8 +809,8 @@
     </rating>
   </programme>
   <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1082,8 +858,8 @@
     </rating>
   </programme>
   <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Elisha Wiesel"</title>
-    <desc>Elisha Wiesel, son of Elie Wiesel and chairman of the Elie Wiesel Foundation, joins Justin Pines in conversation.</desc>
+    <title>Jewish Insights with Justin Pines "Elisha Wiesel: My Father's Son"</title>
+    <desc>From a green mohawk to Goldman Sachs to chairing the Elie Wiesel Foundation, Elisha Wiesel shares how he came back to Judaism, what his father taught him, and how he is carrying that legacy forward today.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1117,8 +893,8 @@
     </rating>
   </programme>
   <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1166,7 +942,7 @@
     </rating>
   </programme>
   <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
+    <title>In The Spotlight "Dara Horn"</title>
     <desc>JBS original conversation series featuring Abigail Pogrebin in discussion with Jewish leaders, authors, and more.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1181,7 +957,7 @@
   </programme>
   <programme start="20261229020000 +0000" stop="20261229033000 +0000" channel="jbs">
     <title>L'Chayim "Cast of Shtisel"</title>
-    <desc>JBS presents "PBS" type coverage of addresses, conventions, events and cultural performances.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1194,7 +970,7 @@
     </rating>
   </programme>
   <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
+    <title>In The Spotlight "Dara Horn"</title>
     <desc>JBS original conversation series featuring Abigail Pogrebin in discussion with Jewish leaders, authors, and more.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1209,7 +985,7 @@
   </programme>
   <programme start="20261229050000 +0000" stop="20261229063000 +0000" channel="jbs">
     <title>L'Chayim "Cast of Shtisel"</title>
-    <desc>Three stars of the hit Israeli series Shtisel -- Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) -- speak about their Jewish backgrounds and how playing Chasidic Jews may have changed their Jewish identities. With Rabbi Mark S. Golub.</desc>
+    <desc>Three stars of the hit Israeli series Shtisel - Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) - speak about their Jewish backgrounds &amp; how playing Chasidic Jews may have changed their Jewish identities. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1222,8 +998,8 @@
     </rating>
   </programme>
   <programme start="20261229070000 +0000" stop="20261229073000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
-    <desc>The senior rabbi of Sutton Place Synagogue joins Abigail Pogrebin to discuss her new book, "Watch How You Go," the grandmother whose parting words gave it its title, and what she calls her vacation from history.</desc>
+    <title>In The Spotlight "Dara Horn"</title>
+    <desc>Award-winning novelist and scholar of Jewish literature Dara Horn joins Abigail Pogrebin to discuss her new book, The Final Solution to the Jewish Question, and the question that followed People Love Dead Jews: What can be done about antisemitism?</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1237,7 +1013,7 @@
   </programme>
   <programme start="20261229080000 +0000" stop="20261229093000 +0000" channel="jbs">
     <title>L'Chayim "Cast of Shtisel"</title>
-    <desc>Three stars of the hit Israeli series Shtisel -- Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) -- speak about their Jewish backgrounds and how playing Chasidic Jews may have changed their Jewish identities. With Rabbi Mark S. Golub.</desc>
+    <desc>Three stars of the hit Israeli series Shtisel - Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) - speak about their Jewish backgrounds &amp; how playing Chasidic Jews may have changed their Jewish identities. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1271,8 +1047,8 @@
     </rating>
   </programme>
   <programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
-    <desc>The senior rabbi of Sutton Place Synagogue joins Abigail Pogrebin to discuss her new book, "Watch How You Go," the grandmother whose parting words gave it its title, and what she calls her vacation from history.</desc>
+    <title>In The Spotlight "Dara Horn"</title>
+    <desc>Award-winning novelist and scholar of Jewish literature Dara Horn joins Abigail Pogrebin to discuss her new book, The Final Solution to the Jewish Question, and the question that followed People Love Dead Jews: What can be done about antisemitism?</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1300,7 +1076,7 @@
   </programme>
   <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="jbs">
     <title>The Aleph Bet "Lesson 8Episode 8"</title>
-    <desc>Hebrew letters "Pay," "Fay," and "Final Fay" are introduced, along with the correct pronunciation of the Hebrew word for a festive Jewish holiday</desc>
+    <desc>Hebrew letters "Pay," "Fay," and "Final Fay" are introduced, along with the correct pronunciation of the Hebrew word for a festive Jewish holiday.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -1320,8 +1096,8 @@
     </rating>
   </programme>
   <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
-    <desc>The senior rabbi of Sutton Place Synagogue joins Abigail Pogrebin to discuss her new book, "Watch How You Go," the grandmother whose parting words gave it its title, and what she calls her vacation from history.</desc>
+    <title>In The Spotlight "Dara Horn"</title>
+    <desc>Award-winning novelist and scholar of Jewish literature Dara Horn joins Abigail Pogrebin to discuss her new book, The Final Solution to the Jewish Question, and the question that followed People Love Dead Jews: What can be done about antisemitism?</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1363,14 +1139,14 @@
   </programme>
   <programme start="20261229200000 +0000" stop="20261229213000 +0000" channel="jbs">
     <title>L'Chayim "Cast of Shtisel"</title>
-    <desc>Three stars of the hit Israeli series Shtisel -- Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) -- speak about their Jewish backgrounds and how playing Chasidic Jews may have changed their Jewish identities. With Rabbi Mark S. Golub.</desc>
+    <desc>Three stars of the hit Israeli series Shtisel - Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) - speak about their Jewish backgrounds &amp; how playing Chasidic Jews may have changed their Jewish identities. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="jbs">
     <title>The Aleph Bet "Lesson 8Episode 8"</title>
-    <desc>Hebrew letters "Pay," "Fay," and "Final Fay" are introduced, along with the correct pronunciation of the Hebrew word for a festive Jewish holiday</desc>
+    <desc>Hebrew letters "Pay," "Fay," and "Final Fay" are introduced, along with the correct pronunciation of the Hebrew word for a festive Jewish holiday.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -1404,14 +1180,14 @@
     </rating>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
     <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1419,7 +1195,7 @@
   </programme>
   <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="jbs">
     <title>L'Chayim "Dudu Fisher"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1439,7 +1215,7 @@
     </rating>
   </programme>
   <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
     <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1447,7 +1223,7 @@
   </programme>
   <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="jbs">
     <title>L'Chayim "Dudu Fisher"</title>
-    <desc>One of Israel's greatest performers, Dudu Fisher describes his father's survival during the Holocaust, his concerns for the State of Israel today and his personal journey from prospective dental student to world renowned cantor and star of Les Miz.</desc>
+    <desc>One of Israel's greatest performers, Dudu Fisher describes his father's survival during the Holocaust, his concerns for the State of Israel today and his personal journey from prospective dental student to world-renowned cantor and star of Les Miz.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1467,29 +1243,29 @@
     </rating>
   </programme>
   <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
-    <desc>The founder of ITIM joins Justin Pines on who gets to be called a Jew in Israel, the stillbirth burial campaign that changed national policy, and the October 7th victims buried outside the fence.</desc>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
+    <desc>Rabbi Dr. Seth Farber, founder of ITIM, joins Justin Pines to explore the families he helps navigate marriage, conversion and burial in Israel, and a Torah teaching on the Jewish family coming home.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="jbs">
     <title>L'Chayim "Dudu Fisher"</title>
-    <desc>One of Israel's greatest performers, Dudu Fisher describes his father's survival during the Holocaust, his concerns for the State of Israel today and his personal journey from prospective dental student to world renowned cantor and star of Les Miz.</desc>
+    <desc>One of Israel's greatest performers, Dudu Fisher describes his father's survival during the Holocaust, his concerns for the State of Israel today and his personal journey from prospective dental student to world-renowned cantor and star of Les Miz.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
-    <desc>The senior rabbi of Sutton Place Synagogue joins Abigail Pogrebin to discuss her new book, "Watch How You Go," the grandmother whose parting words gave it its title, and what she calls her vacation from history.</desc>
+    <title>In The Spotlight "The Goldschmidts"</title>
+    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1537,22 +1313,22 @@
     </rating>
   </programme>
   <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
-    <desc>The founder of ITIM joins Justin Pines on who gets to be called a Jew in Israel, the stillbirth burial campaign that changed national policy, and the October 7th victims buried outside the fence.</desc>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
+    <desc>Rabbi Dr. Seth Farber, founder of ITIM, joins Justin Pines to explore the families he helps navigate marriage, conversion and burial in Israel, and a Torah teaching on the Jewish family coming home.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1573,7 +1349,7 @@
   </programme>
   <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="jbs">
     <title>Jewish Insights with Justin Pines "Zusha: Two Friends Making Music for the Soul"</title>
-    <desc>For the 100th episode of Jewish Insights, Justin is joined by Zusha. Shlomo Gaisin and Zechariah Goldschmiedt discuss their creative process, their “hevruta” partnership, and the spiritual connection between their music and the Jewish soul</desc>
+    <desc>For the 100th episode of Jewish Insights, Justin is joined by Zusha. Shlomo Gaisin and Zechariah Goldschmiedt discuss their creative process, their “hevruta” partnership, and the spiritual connection between their music and the Jewish soul.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1587,21 +1363,21 @@
   </programme>
   <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="jbs">
     <title>L'Chayim "Dudu Fisher"</title>
-    <desc>One of Israel's greatest performers, Dudu Fisher describes his father's survival during the Holocaust, his concerns for the State of Israel today and his personal journey from prospective dental student to world renowned cantor and star of Les Miz.</desc>
+    <desc>One of Israel's greatest performers, Dudu Fisher describes his father's survival during the Holocaust, his concerns for the State of Israel today and his personal journey from prospective dental student to world-renowned cantor and star of Les Miz.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
-    <desc>Emmy Award-winning actress and outspoken advocate for Israel and against antisemitism Debra Messing joins Jonah Platt for a live conversation from Houston, TX.</desc>
+    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1614,15 +1390,15 @@
     </rating>
   </programme>
   <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Israel Is The Star of Eurovision Again"</title>
+    <desc>It’s a conundrum. On the one hand, Israel is the devil in Europe and around the world, and yet the same people who hate her love her music.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Türkü Avci"</title>
+    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1635,7 +1411,7 @@
     </rating>
   </programme>
   <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Adam Louis Klein"</title>
+    <title>The ISGAP Hour "Ambassador Yechiel Leiter"</title>
     <desc>The ISGAP Hour is a series on antisemitism from ISGAP.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1643,7 +1419,7 @@
   </programme>
   <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="jbs">
     <title>L'Chayim "Orin Wolf"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1663,14 +1439,14 @@
     </rating>
   </programme>
   <programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Türkü Avci"</title>
+    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
+    <title>Thinking Out Loud "Israel Is The Star of Eurovision Again"</title>
     <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1678,7 +1454,7 @@
   </programme>
   <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="jbs">
     <title>L'Chayim "Orin Wolf"</title>
-    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2018, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1698,15 +1474,15 @@
     </rating>
   </programme>
   <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Adam Louis Klein"</title>
-    <desc>Adam Louis-Klein, writer, anthropologist and founder of the Movement Against Antizionism (MAAZ), joins ISGAP Research Fellow Shai Davidai in conversation.</desc>
+    <title>The ISGAP Hour "Ambassador Yechiel Leiter"</title>
+    <desc>Yechiel Leiter, Israel’s Ambassador to the United States is this week's guest on the ISGAP Hour.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="jbs">
     <title>L'Chayim "Orin Wolf"</title>
-    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2018, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1719,8 +1495,8 @@
     </rating>
   </programme>
   <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
-    <desc>The founder of ITIM joins Justin Pines on who gets to be called a Jew in Israel, the stillbirth burial campaign that changed national policy, and the October 7th victims buried outside the fence.</desc>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
+    <desc>Rabbi Dr. Seth Farber, founder of ITIM, joins Justin Pines to explore the families he helps navigate marriage, conversion and burial in Israel, and a Torah teaching on the Jewish family coming home.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1740,8 +1516,8 @@
     </rating>
   </programme>
   <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1754,8 +1530,8 @@
     </rating>
   </programme>
   <programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Israel Is The Star of Eurovision Again"</title>
+    <desc>It’s a conundrum. On the one hand, Israel is the devil in Europe and around the world, and yet the same people who hate her love her music.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1768,15 +1544,15 @@
     </rating>
   </programme>
   <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Adam Louis Klein"</title>
-    <desc>Adam Louis-Klein, writer, anthropologist and founder of the Movement Against Antizionism (MAAZ), joins ISGAP Research Fellow Shai Davidai in conversation.</desc>
+    <title>The ISGAP Hour "Ambassador Yechiel Leiter"</title>
+    <desc>Yechiel Leiter, Israel’s Ambassador to the United States is this week's guest on the ISGAP Hour.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1789,15 +1565,15 @@
     </rating>
   </programme>
   <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Israel Is The Star of Eurovision Again"</title>
+    <desc>It’s a conundrum. On the one hand, Israel is the devil in Europe and around the world, and yet the same people who hate her love her music.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Türkü Avci"</title>
+    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1810,8 +1586,8 @@
     </rating>
   </programme>
   <programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
-    <desc>The senior rabbi of Sutton Place Synagogue joins Abigail Pogrebin to discuss her new book, "Watch How You Go," the grandmother whose parting words gave it its title, and what she calls her vacation from history.</desc>
+    <title>In The Spotlight "Dara Horn"</title>
+    <desc>Award-winning novelist and scholar of Jewish literature Dara Horn joins Abigail Pogrebin to discuss her new book, The Final Solution to the Jewish Question, and the question that followed People Love Dead Jews: What can be done about antisemitism?</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1825,7 +1601,7 @@
   </programme>
   <programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="jbs">
     <title>L'Chayim "Orin Wolf"</title>
-    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2019, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
+    <desc>Broadway producer Orin Wolf discusses his Jewish background, his love of Israel, his philosophy of theater, and the story behind his creating the Tony Award-winning Best Musical of 2018, “The Band’s Visit.” L’Chayim with Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1838,8 +1614,8 @@
     </rating>
   </programme>
   <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Adam Louis Klein"</title>
-    <desc>Adam Louis-Klein, writer, anthropologist and founder of the Movement Against Antizionism (MAAZ), joins ISGAP Research Fellow Shai Davidai in conversation.</desc>
+    <title>The ISGAP Hour "Antizionism and the Campus"</title>
+    <desc>Columbia professor Shai Davidai, Professor Andrew Pessin and student leader Tali Smus examine antizionism and antisemitism on university campuses, from their ideological roots and normalization to the experiences of students confronting them.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1852,8 +1628,8 @@
     </rating>
   </programme>
   <programme start="20261231233000 +0000" stop="20270101000000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Türkü Avci"</title>
+    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1866,7 +1642,7 @@
     </rating>
   </programme>
   <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1874,7 +1650,7 @@
   </programme>
   <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="jbs">
     <title>L'Chayim "Daniel Cohen"</title>
-    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community.</desc>
+    <desc>Interviews with the most outstanding leaders, newsmakers and celebrities on the world Jewish scene today who address the issues and events of importance to the Jewish community. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1894,7 +1670,7 @@
     </rating>
   </programme>
   <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -1909,7 +1685,7 @@
   </programme>
   <programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="jbs">
     <title>Totally Booked "Zibby Owens with Dan Senor"</title>
-    <desc>Dan Senor, bestselling author and podcast host joins Zibby Owens to discuss, The Genius of Israel, his book exploring the people, culture and societal bonds behind Israel's resilience and its ability to endure in times of crisis.</desc>
+    <desc>Dan Senor, bestselling author and podcast host, joins Zibby Owens to discuss The Genius of Israel, his book exploring the people, culture and societal bonds behind Israel's resilience and its ability to endure in times of crisis.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1922,8 +1698,8 @@
     </rating>
   </programme>
   <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
-    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
+    <title>Being Jewish with Jonah Platt "Mosab Hassan Yousef"</title>
+    <desc>Mosab Hassan Yousef, son of a Hamas co-founder and former Shin Bet informant known as “The Green Prince,” joins Jonah Platt for a live conversation recorded at the Jewish American Summit in Los Angeles.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1943,15 +1719,15 @@
     </rating>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Türkü Avci"</title>
+    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Micah Halpern"</title>
-    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <title>Thinking Out Loud "Israel Is The Star of Eurovision Again"</title>
+    <desc>It’s a conundrum. On the one hand, Israel is the devil in Europe and around the world, and yet the same people who hate her love her music.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1971,8 +1747,8 @@
     </rating>
   </programme>
   <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Adam Louis Klein"</title>
-    <desc>Adam Louis-Klein, writer, anthropologist and founder of the Movement Against Antizionism (MAAZ), joins ISGAP Research Fellow Shai Davidai in conversation.</desc>
+    <title>The ISGAP Hour "Antizionism and the Campus"</title>
+    <desc>Columbia professor Shai Davidai, Professor Andrew Pessin and student leader Tali Smus examine antizionism and antisemitism on university campuses, from their ideological roots and normalization to the experiences of students confronting them.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -1985,22 +1761,22 @@
     </rating>
   </programme>
   <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Türkü Avci"</title>
+    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
-    <desc>The founder of ITIM joins Justin Pines on who gets to be called a Jew in Israel, the stillbirth burial campaign that changed national policy, and the October 7th victims buried outside the fence.</desc>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
+    <desc>Rabbi Dr. Seth Farber, founder of ITIM, joins Justin Pines to explore the families he helps navigate marriage, conversion and burial in Israel, and a Torah teaching on the Jewish family coming home.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
-    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
+    <title>Being Jewish with Jonah Platt "Tovah Feldshuh"</title>
+    <desc>Tovah Feldshuh, six-time Emmy and Tony nominee and star of Netflix’s returning Nobody Wants This, joins Jonah Platt in conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -2020,22 +1796,22 @@
     </rating>
   </programme>
   <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="jbs">
-    <title>Defending Israel "David Harris"</title>
-    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <title>Defending Israel "Türkü Avci"</title>
+    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
-    <desc>A look back at Jonah Platt’s conversations exploring personal experiences with antisemitism and perspectives on confronting Jew hatred in this special compilation episode.</desc>
+    <title>Being Jewish with Jonah Platt "Mosab Hassan Yousef"</title>
+    <desc>Mosab Hassan Yousef, son of a Hamas co-founder and former Shin Bet informant known as “The Green Prince,” joins Jonah Platt for a live conversation recorded at the Jewish American Summit in Los Angeles.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -2048,8 +1824,8 @@
     </rating>
   </programme>
   <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
-    <desc>The senior rabbi of Sutton Place Synagogue joins Abigail Pogrebin to discuss her new book, "Watch How You Go," the grandmother whose parting words gave it its title, and what she calls her vacation from history.</desc>
+    <title>In The Spotlight "The Goldschmidts"</title>
+    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -2070,7 +1846,7 @@
   </programme>
   <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="jbs">
     <title>Torah Parsha "Shemot"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z"l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -2090,14 +1866,14 @@
     </rating>
   </programme>
   <programme start="20270102013000 +0000" stop="20270102023000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
     <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270102023000 +0000" stop="20270102033000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <title>Being Jewish with Jonah Platt "Tovah Feldshuh"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -2140,7 +1916,7 @@
   </programme>
   <programme start="20270102093000 +0000" stop="20270102103000 +0000" channel="jbs">
     <title>Jewish Insights with Justin Pines "Zusha: Two Friends Making Music for the Soul"</title>
-    <desc>For the 100th episode of Jewish Insights, Justin is joined by Zusha. Shlomo Gaisin and Zechariah Goldschmiedt discuss their creative process, their “hevruta” partnership, and the spiritual connection between their music and the Jewish soul</desc>
+    <desc>For the 100th episode of Jewish Insights, Justin is joined by Zusha. Shlomo Gaisin and Zechariah Goldschmiedt discuss their creative process, their “hevruta” partnership, and the spiritual connection between their music and the Jewish soul.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -2168,14 +1944,14 @@
   </programme>
   <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="jbs">
     <title>Shalom Kids "For Heaven's Sake"</title>
-    <desc>When his grandfather dies, young Isaiah wonders about heaven and begins asking the people around him. A multicultural Jewish Lights book written by Sandy Eisenberg Sasso, with illustrations by Kathryn Kunz Finney. Read by Ruth Golub.</desc>
+    <desc>When his grandfather dies, young Isaiah wonders about heaven and begins asking the people around him. A multicultural Jewish Lights book written by Sandy Eisenberg Sasso, with illustrations by Kathryn Kunz Finney. Read by Ruth Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-Y</value>
     </rating>
   </programme>
   <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="jbs">
     <title>Shalom Kids "Noah and the Ziz"</title>
-    <desc>Story of a giant yellow bird who collected the animals for the ark. Author Jacqueline Jules created the Ziz character from a mythological bird mentioned in the Book of Psalms. Illustrations by Katherine Janus Kahn. Read by Ruth Golub.</desc>
+    <desc>Story of a giant yellow bird who collected the animals for the ark. Author Jacqueline Jules created the Ziz character from a mythological bird mentioned in the Book of Psalms. Illustrations by Katherine Janus Kahn. Read by Ruth Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-Y</value>
     </rating>
@@ -2188,8 +1964,8 @@
     </rating>
   </programme>
   <programme start="20270102133000 +0000" stop="20270102143000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
-    <desc>The founder of ITIM joins Justin Pines on who gets to be called a Jew in Israel, the stillbirth burial campaign that changed national policy, and the October 7th victims buried outside the fence.</desc>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
+    <desc>Rabbi Dr. Seth Farber, founder of ITIM, joins Justin Pines to explore the families he helps navigate marriage, conversion and burial in Israel, and a Torah teaching on the Jewish family coming home.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -2210,7 +1986,7 @@
   </programme>
   <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="jbs">
     <title>Torah Parsha "Shemot"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z”l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z"l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
     <rating system="MPAA">
       <value>TV-G</value>
     </rating>
@@ -2230,29 +2006,29 @@
     </rating>
   </programme>
   <programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "Rabbi Dr. Seth Farber"</title>
-    <desc>The founder of ITIM joins Justin Pines on who gets to be called a Jew in Israel, the stillbirth burial campaign that changed national policy, and the October 7th victims buried outside the fence.</desc>
+    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
+    <desc>Rabbi Dr. Seth Farber, founder of ITIM, joins Justin Pines to explore the families he helps navigate marriage, conversion and burial in Israel, and a Torah teaching on the Jewish family coming home.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
-    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
+    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270102230000 +0000" stop="20270103003000 +0000" channel="jbs">
     <title>L'Chayim "Cast of Shtisel"</title>
-    <desc>Three stars of the hit Israeli series Shtisel -- Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) -- speak about their Jewish backgrounds and how playing Chasidic Jews may have changed their Jewish identities. With Rabbi Mark S. Golub.</desc>
+    <desc>Three stars of the hit Israeli series Shtisel - Michael Aloni (Kive), Dov Glickman (Shulem) and Neta Riskin (Giti) - speak about their Jewish backgrounds &amp; how playing Chasidic Jews may have changed their Jewish identities. With Mark S. Golub z"l.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="jbs">
-    <title>In The Spotlight "Rabbi Rachel Ain"</title>
-    <desc>The senior rabbi of Sutton Place Synagogue joins Abigail Pogrebin to discuss her new book, "Watch How You Go," the grandmother whose parting words gave it its title, and what she calls her vacation from history.</desc>
+    <title>In The Spotlight "Dara Horn"</title>
+    <desc>Award-winning novelist and scholar of Jewish literature Dara Horn joins Abigail Pogrebin to discuss her new book, The Final Solution to the Jewish Question, and the question that followed People Love Dead Jews: What can be done about antisemitism?</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
@@ -2272,14 +2048,14 @@
     </rating>
   </programme>
   <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Fighting Jew Hate Mashup"</title>
+    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
     <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
   </programme>
   <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Adam Louis Klein"</title>
+    <title>The ISGAP Hour "Antizionism and the Campus"</title>
     <desc>The ISGAP Hour is a series on antisemitism from ISGAP.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
@@ -2981,6 +2757,230 @@
   <programme start="20270106080000 +0000" stop="20270106093000 +0000" channel="jbs">
     <title>L'Chayim "Riskin &amp; Brander"</title>
     <desc>The founding dean and Chancellor Emeritus of Ohr Torah Stone educational institutions, Shlomo Riskin, and the new President of Ohr Torah Stone, Kenneth Brander, share their perspectives on women in Judaism and the essence of Torah.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106093000 +0000" stop="20270106103000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106103000 +0000" stop="20270106110000 +0000" channel="jbs">
+    <title>In The Spotlight "Shaul Magid"</title>
+    <desc>The Satmar Rebbe called Zionism heresy and built the largest Hasidic group in the world. Harvard's Shaul Magid joins Abigail Pogrebin on his new book, the Three Oaths, and a theology most Jews rejected.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106110000 +0000" stop="20270106113000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106113000 +0000" stop="20270106120000 +0000" channel="jbs">
+    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
+    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106120000 +0000" stop="20270106130000 +0000" channel="jbs">
+    <title>JL Minute "News and Analysis of Weekly Events in Israel"</title>
+    <desc>JNS Bureau Chief Alex Traiman and journalist Josh Hasten break down the week’s events in Israel, offering clear, timely news and analysis on The Jerusalem Minute.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106130000 +0000" stop="20270106133000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106133000 +0000" stop="20270106140000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106140000 +0000" stop="20270106150000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Raphael Bob-Waksberg"</title>
+    <desc>Award-winning writer, producer and comedian Raphael Bob-Waksberg, creator of BoJack Horseman and the Jewish family comedy Long Story Short, joins Jonah Platt in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106150000 +0000" stop="20270106160000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Joey Rosenfeld"</title>
+    <desc>Clinical social worker and host of the podcast Inward, Rabbi Joey Rosenfeld discusses teaching Kabbalah and Chassidut as a practical response to anxiety, trauma and addiction.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106160000 +0000" stop="20270106170000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106170000 +0000" stop="20270106173000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106173000 +0000" stop="20270106180000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106180000 +0000" stop="20270106190000 +0000" channel="jbs">
+    <title>Robert Siegel "What's Next in Washington 2027"</title>
+    <desc>Robert Siegel is joined by NPR’s Tamara Keith, Columbia Business School’s Abby Joseph Cohen and political scholar Norm Ornstein for a panel discussion on the political landscape ahead.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106190000 +0000" stop="20270106200000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Shai Davidai"</title>
+    <desc>Shai Davidai, former Columbia Business School professor, outspoken advocate against campus antisemitism and ISGAP Research Fellow, joins Jonah Platt in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106200000 +0000" stop="20270106213000 +0000" channel="jbs">
+    <title>L'Chayim "Riskin &amp; Brander"</title>
+    <desc>The founding dean and Chancellor Emeritus of Ohr Torah Stone educational institutions, Shlomo Riskin, and the new President of Ohr Torah Stone, Kenneth Brander, share their perspectives on women in Judaism and the essence of Torah.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106213000 +0000" stop="20270106220000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106220000 +0000" stop="20270106230000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106230000 +0000" stop="20270106233000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270106233000 +0000" stop="20270107000000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107000000 +0000" stop="20270107003000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107003000 +0000" stop="20270107010000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107010000 +0000" stop="20270107030000 +0000" channel="jbs">
+    <title>Yeshiva University Basketball "Sarah Lawrence College at Yeshiva University"</title>
+    <desc>The Yeshiva University Maccabees compete in the 2026-2027 men’s basketball season.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107030000 +0000" stop="20270107033000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107033000 +0000" stop="20270107040000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107040000 +0000" stop="20270107043000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>Lifelong Jewish frontline activist and JBS strategic analyst David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107043000 +0000" stop="20270107050000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>"Thinking Out Loud" with columnist and social and political commentator, Micah Halpern ("The Micah Report"), with analysis of stories, op-ed pieces and political cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107050000 +0000" stop="20270107060000 +0000" channel="jbs">
+    <title>L'Chayim "Attorney Jay Goldberg"</title>
+    <desc>Criminal law attorney and US Constitutional scholar Jay Goldberg discusses his career as both prosecutor and defense attorney in some of the nation's most high-profile cases described in his autobiography The Courtroom is My Theater.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107060000 +0000" stop="20270107063000 +0000" channel="jbs">
+    <title>ILTV Insider</title>
+    <desc>Israelis discuss politics and other pressing issues of the day. A production of ILTV in Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107063000 +0000" stop="20270107070000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107070000 +0000" stop="20270107080000 +0000" channel="jbs">
+    <title>Totally Booked "Zibby Owens with Maria Shriver"</title>
+    <desc>Maria Shriver joins Zibby Owens for a conversation about identity, reinvention, faith, family and finding purpose, inspired by Zibby’s Between Chapters and Shriver’s poetry collection I Am Maria.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107080000 +0000" stop="20270107090000 +0000" channel="jbs">
+    <title>L'Chayim "Attorney Jay Goldberg"</title>
+    <desc>Criminal law attorney and US Constitutional scholar Jay Goldberg discusses his career as both prosecutor and defense attorney in some of the nation's most high-profile cases described in his autobiography The Courtroom is My Theater.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270107090000 +0000" stop="20270107100000 +0000" channel="jbs">
+    <title>Identity/Crisis "The Role of Journalism in a Post-Truth Age"</title>
+    <desc>Yehuda Kurtzer sits down with journalist Abigail Pogrebin to explore how media, authority and public conversation are changing as traditional standards of journalism dissolve and algorithms shape what we see and believe.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
