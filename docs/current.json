@@ -13,13 +13,13 @@
     "name": "WeatherNation",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:00:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "start": "2027-01-01T09:00:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     },
     "next": {
       "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
-      "start": "2026-12-31T11:00:00+00:00",
-      "end": "2026-12-31T13:00:00+00:00"
+      "start": "2027-01-01T11:00:00+00:00",
+      "end": "2027-01-01T13:00:00+00:00"
     }
   },
   "realamericasvoice": {
@@ -31,78 +31,78 @@
     "name": "QVC",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:00:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T09:00:00+00:00",
+      "end": "2027-01-01T12:00:00+00:00"
     },
     "next": {
-      "title": "Skechers Powered by Serta Mattress",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "title": "Fri-YAY! Fashion Deals With Leah Williams",
+      "start": "2027-01-01T12:00:00+00:00",
+      "end": "2027-01-01T14:00:00+00:00"
     }
   },
   "hsn": {
     "name": "HSN",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:00:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     },
     "next": {
-      "title": "Now That's Creative Cooking! With Suzanne",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "title": "Emryn House - Farmhouse Decor & Textiles",
+      "start": "2027-01-01T11:00:00+00:00",
+      "end": "2027-01-01T12:00:00+00:00"
     }
   },
   "nhkworld": {
     "name": "NHK World-Japan",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:15:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
-      "title": "NHK Newsline",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T10:15:00+00:00"
+      "title": "Amida-Yu Bathhouse: Rebuilding a Community",
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "buzzr": {
     "name": "Buzzr",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
-      "title": "Temptation",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "title": "Press Your Luck",
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "byutv": {
     "name": "BYUtv",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:28:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     },
     "next": {
-      "title": "Lark Rise to Candleford",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "title": "The Story Trek",
+      "start": "2027-01-01T11:00:00+00:00",
+      "end": "2027-01-01T11:30:00+00:00"
     }
   },
   "ewtn": {
     "name": "EWTN",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T09:00:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
-      "title": "Living Right With Dr. Ray",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "title": "Live With Passion!",
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "rightnowtv": {
@@ -114,26 +114,26 @@
     "name": "Classic Arts Showcase",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T07:00:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "start": "2027-01-01T07:00:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     },
     "next": {
       "title": "Classic Arts Showcase",
-      "start": "2026-12-31T11:00:00+00:00",
-      "end": "2026-12-31T15:00:00+00:00"
+      "start": "2027-01-01T11:00:00+00:00",
+      "end": "2027-01-01T15:00:00+00:00"
     }
   },
   "nrbtv": {
     "name": "NRB TV",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:00:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "start": "2027-01-01T09:00:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     },
     "next": {
-      "title": "Something Good With Dr. Ron Jones",
-      "start": "2026-12-31T11:00:00+00:00",
-      "end": "2026-12-31T11:30:00+00:00"
+      "title": "Discerning Our Days",
+      "start": "2027-01-01T11:00:00+00:00",
+      "end": "2027-01-01T11:30:00+00:00"
     }
   },
   "smtv": {
@@ -145,13 +145,13 @@
     "name": "Impact",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
-      "title": "The Jim Bakker Show",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "title": "Words of Life With Pastor Biard",
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "tvriworld": {
@@ -163,13 +163,13 @@
     "name": "NOST",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T08:35:00+00:00",
-      "end": "2026-12-31T10:20:00+00:00"
+      "start": "2027-01-01T08:50:00+00:00",
+      "end": "2027-01-01T10:50:00+00:00"
     },
     "next": {
-      "title": "Funny Face",
-      "start": "2026-12-31T10:20:00+00:00",
-      "end": "2026-12-31T12:15:00+00:00"
+      "title": "The Man From Utah",
+      "start": "2027-01-01T10:50:00+00:00",
+      "end": "2027-01-01T12:00:00+00:00"
     }
   },
   "faithworld": {
@@ -186,26 +186,26 @@
     "name": "Create",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
-      "title": "Rick Steves' Europe",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "title": "The Best of the Joy of Painting",
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "world": {
     "name": "World Channel",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:00:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T09:30:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
-      "title": "Live From the LBJ Library With Mark Updegrove",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "title": "Stories From the Stage",
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "skyweather": {
@@ -217,65 +217,65 @@
     "name": "ROAR",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T08:30:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
       "title": "Paid Programming",
-      "start": "2026-12-31T10:30:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "thenest": {
     "name": "The Nest",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:00:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T08:00:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     },
     "next": {
       "title": "Paid Programming",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "start": "2027-01-01T11:00:00+00:00",
+      "end": "2027-01-01T11:30:00+00:00"
     }
   },
   "comet": {
     "name": "Comet",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T12:00:00+00:00"
     },
     "next": {
-      "title": "Inspiration Ministries",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T12:00:00+00:00"
+      "title": "Paid Programming",
+      "start": "2027-01-01T12:00:00+00:00",
+      "end": "2027-01-01T12:30:00+00:00"
     }
   },
   "charge": {
     "name": "Charge!",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:00:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T10:30:00+00:00"
     },
     "next": {
       "title": "Paid Programming",
-      "start": "2026-12-31T10:00:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "start": "2027-01-01T10:30:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     }
   },
   "jltv": {
     "name": "JLTV",
     "current": {
       "title": "Unknown",
-      "start": "2026-12-31T09:30:00+00:00",
-      "end": "2026-12-31T10:30:00+00:00"
+      "start": "2027-01-01T10:00:00+00:00",
+      "end": "2027-01-01T11:00:00+00:00"
     },
     "next": {
-      "title": "The George Burns and Gracie Allen Show",
-      "start": "2026-12-31T10:30:00+00:00",
-      "end": "2026-12-31T11:00:00+00:00"
+      "title": "Total Body Sculpt Plus",
+      "start": "2027-01-01T11:00:00+00:00",
+      "end": "2027-01-01T12:00:00+00:00"
     }
   }
 }
