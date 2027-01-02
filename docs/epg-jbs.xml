@@ -3,202 +3,6 @@
   <channel id="jbs">
     <display-name>JBS</display-name>
   </channel>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="jbs">
-    <title>Defending Israel "Türkü Avci"</title>
-    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="jbs">
-    <title>Thinking Out Loud "Israel Is The Star of Eurovision Again"</title>
-    <desc>It’s a conundrum. On the one hand, Israel is the devil in Europe and around the world, and yet the same people who hate her love her music.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="jbs">
-    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
-    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="jbs">
-    <title>The ISGAP Hour "Antizionism and the Campus"</title>
-    <desc>Columbia professor Shai Davidai, Professor Andrew Pessin and student leader Tali Smus examine antizionism and antisemitism on university campuses, from their ideological roots and normalization to the experiences of students confronting them.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="jbs">
-    <title>Defending Israel "Türkü Avci"</title>
-    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
-    <desc>Rabbi Dr. Seth Farber, founder of ITIM, joins Justin Pines to explore the families he helps navigate marriage, conversion and burial in Israel, and a Torah teaching on the Jewish family coming home.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Tovah Feldshuh"</title>
-    <desc>Tovah Feldshuh, six-time Emmy and Tony nominee and star of Netflix’s returning Nobody Wants This, joins Jonah Platt in conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="jbs">
-    <title>Totally Booked "Zibby Owens with Annabelle Gurwitch, Jordan Roter and Laura Tremaine"</title>
-    <desc>Annabelle Gurwitch, Jordan Roter and Laura Tremaine share their experiences as writers with Zibby Owens, discussing the role of humor in their lives and work and how they navigate life's challenges and transitions.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="jbs">
-    <title>Defending Israel "Türkü Avci"</title>
-    <desc>Türkü Avci, a young Turkish Muslim woman, went to Israel to study at Hebrew University and ended up being a political refugee in Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="jbs">
-    <title>For Heaven's Sake "Israel: The Sum of Our Fears"</title>
-    <desc>Amid protests against Israel’s new government, Donniel Hartman and Yossi Klein Halevi examine the competing fears driving Israeli politics and ask whether the fragile coalition can help bridge the country’s deepening divisions.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Mosab Hassan Yousef"</title>
-    <desc>Mosab Hassan Yousef, son of a Hamas co-founder and former Shin Bet informant known as “The Green Prince,” joins Jonah Platt for a live conversation recorded at the Jewish American Summit in Los Angeles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="jbs">
-    <title>L'Chayim "Daniel Cohen"</title>
-    <desc>Daniel Cohen, senior rabbi of Congregation Agudath Sholom in Stamford, talks about a moment in all of our lives when we experience a wake-up call.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="jbs">
-    <title>In The Spotlight "The Goldschmidts"</title>
-    <desc>Writer Avital Chizhik-Goldschmidt and Rabbi Benjamin Goldschmidt join Abigail Pogrebin on Altneu, Orthodox feminism, leadership on both sides of the mechitza, and raising four kids while building a shul.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="jbs">
-    <title>In Memoriam 2026</title>
-    <desc>A moment of remembrance devoted to notable Jewish figures who passed away in 2026, including Abraham Foxman, Gloria Steinem, Alan Greenspan, Clive Davis, Barney Frank, Ada Yonath, Peter Max and others.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="jbs">
-    <title>ILTV Israel News</title>
-    <desc>JBS presents ILTV English Language News from Israel.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="jbs">
-    <title>Torah Parsha "Shemot"</title>
-    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z"l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
-    <rating system="MPAA">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102003000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102013000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>Pre-recorded Orthodox Friday night Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102023000 +0000" channel="jbs">
-    <title>Jewish Insights with Justin Pines "What Makes a Jewish State Jewish"</title>
-    <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102023000 +0000" stop="20270102033000 +0000" channel="jbs">
-    <title>Being Jewish with Jonah Platt "Tovah Feldshuh"</title>
-    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102043000 +0000" channel="jbs">
-    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
-    <desc>JBS provides the exclusive opportunity for people to share in the Orthodox Shabbat services of the Hampton Synagogue.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102043000 +0000" stop="20270102060000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>For those unable to attend services in person, JBS provides the exclusive opportunity for people to share in the services of Central Synagogue in Manhattan, one of the leading Reform synagogues in America.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="jbs">
-    <title>Jewish 101 "Do and Understand"</title>
-    <desc>Learn two of the most important words in the Jewish Tradition, "Na'aseh V'Nishmah," ("We Will Do and We Will Understand"), and how they reflect the rabbinic view of the way one embraces Jewish observance.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102070000 +0000" stop="20270102083000 +0000" channel="jbs">
-    <title>Central Synagogue "Reform Shabbat Service"</title>
-    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102083000 +0000" stop="20270102093000 +0000" channel="jbs">
-    <title>Hampton Synagogue Cantorial Concert</title>
-    <desc>Heard each Shabbat on JBS, Cantors Netanel Hershtik of Hampton Synagogue and Daniel Mutlu of Central Synagogue perform together for the first time at Hampton’s 31st annual Thanksgiving Weekend Concert, with the synagogue choir and pianist Alan Mason.</desc>
-    <rating system="MPAA">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20270102093000 +0000" stop="20270102103000 +0000" channel="jbs">
     <title>Jewish Insights with Justin Pines "Zusha: Two Friends Making Music for the Soul"</title>
     <desc>For the 100th episode of Jewish Insights, Justin is joined by Zusha. Shlomo Gaisin and Zechariah Goldschmiedt discuss their creative process, their “hevruta” partnership, and the spiritual connection between their music and the Jewish soul.</desc>
@@ -3079,6 +2883,209 @@
   <programme start="20270115100000 +0000" stop="20270115103000 +0000" channel="jbs">
     <title>Defending Israel "David Harris"</title>
     <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115103000 +0000" stop="20270115110000 +0000" channel="jbs">
+    <title>Thinking Out Loud "Micah Halpern"</title>
+    <desc>Journalist and commentator Micah Halpern, The Micah Report, analyzes stories, op-ed pieces and cartoons in the news.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115110000 +0000" stop="20270115113000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115113000 +0000" stop="20270115120000 +0000" channel="jbs">
+    <title>Harmony Yoga "Kripalu Yoga Sessions"</title>
+    <desc>Occupational Therapist and Reiki Master Carol Shwidock leads viewers through yoga exercises to strengthen and restore body, mind and spirit.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115120000 +0000" stop="20270115130000 +0000" channel="jbs">
+    <title>The ISGAP Hour "Adam Louis-Klein"</title>
+    <desc>Adam Louis-Klein, writer, anthropologist and founder of the Movement Against Antizionism (MAAZ), joins ISGAP Research Fellow Shai Davidai in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115130000 +0000" stop="20270115133000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115133000 +0000" stop="20270115140000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115140000 +0000" stop="20270115150000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Rabbi Haskel LooksteinEpisode Pt. 1"</title>
+    <desc>Rabbi Haskel Lookstein in conversation with Justin Pines. Part 1.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115150000 +0000" stop="20270115160000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <desc>Debra Messing, Emmy Award-winning actress best known for Will &amp; Grace and outspoken advocate for Israel and the Jewish community, joins Jonah Platt in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115160000 +0000" stop="20270115163000 +0000" channel="jbs">
+    <title>Totally Booked "Zibby Owens with Kerry Clare"</title>
+    <desc>Novelist Kerry Clare joins Zibby Owens to discuss writing funny, complicated women, the pressures of “having it all,” and what it means to thrive on one’s own terms.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115163000 +0000" stop="20270115170000 +0000" channel="jbs">
+    <title>Jewish 101 "The Shabbat"</title>
+    <desc>Begin the study of the values and world view of the Jewish Tradition by exploring a fascinating wrinkle in the Ten Commandments.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115170000 +0000" stop="20270115173000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115173000 +0000" stop="20270115180000 +0000" channel="jbs">
+    <title>Defending Israel "David Harris"</title>
+    <desc>David Harris delves into critical issues facing American Jewry and its relationship with the state of Israel.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115180000 +0000" stop="20270115190000 +0000" channel="jbs">
+    <title>For Heaven's Sake "Donniel Hartman and Yossi Klein Halevi"</title>
+    <desc>Hosts Donniel Hartman and Yossi Klein Halevi engage in constructive disagreement as they discuss the moral aspects of topics affecting Israel, world Jewry and the future of Zionism.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115190000 +0000" stop="20270115200000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <desc>Debra Messing, Emmy Award-winning actress best known for Will &amp; Grace and outspoken advocate for Israel and the Jewish community, joins Jonah Platt in conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115200000 +0000" stop="20270115210000 +0000" channel="jbs">
+    <title>L'Chayim "Actress Ayelet Zurer"</title>
+    <desc>Award-winning Israeli Actress Ayelet Zurer discusses her feelings about acting and creating art, and describes portraying the Haredi widow "Elisheva" on the hit Israeli series on Netflix, Shtisel. With Mark S. Golub z"l.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115210000 +0000" stop="20270115213000 +0000" channel="jbs">
+    <title>In The Spotlight "Historian Simon Sebag Montefiore"</title>
+    <desc>British historian Simon Sebag Montefiore discusses The Cauldron, his history of 19 Middle Eastern countries, and explains why he believes the colonial framework no longer explains the region.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115213000 +0000" stop="20270115220000 +0000" channel="jbs">
+    <title>In The Spotlight "Rabbi Rachel Ain: Watch How You Go"</title>
+    <desc>Rabbi Rachel Ain of Sutton Place Synagogue joins Abigail Pogrebin on her first book, written as a letter to her two sons, the end of what she calls a vacation from history, and the Navy motto she still lives by.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115220000 +0000" stop="20270115223000 +0000" channel="jbs">
+    <title>JBS Daily News</title>
+    <desc>ILTV reporting from Israel and JBS coverage of American and global Jewish news, culture and community, hosted by Teisha Bader.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270115223000 +0000" stop="20270115230000 +0000" channel="jbs">
+    <title>Torah Parsha "Bo"</title>
+    <desc>Rabbinic luminaries Rabbi Jonathan Sacks z"l and Rabbi Shlomo Riskin offer timeless wisdom from the Torah portion, guiding life and learning for the week ahead.</desc>
+    <rating system="MPAA">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20270115230000 +0000" stop="20270116003000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116003000 +0000" stop="20270116013000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>Pre-recorded Orthodox Friday night Shabbat services led by Rabbi Marc Schneier and Rabbi Avraham Bronstein, with Cantor Netanel Hershtik and Maestro Izhak Haimov and the Hampton Synagogue Choir. With Hebrew, transliteration and English subtitles.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116013000 +0000" stop="20270116023000 +0000" channel="jbs">
+    <title>Jewish Insights with Justin Pines "Rabbi Haskel LooksteinEpisode Pt. 1"</title>
+    <desc>Join JBS CEO Justin Pines to explore the Torah, people, and historical events shaping the Jewish journey.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116023000 +0000" stop="20270116033000 +0000" channel="jbs">
+    <title>Being Jewish with Jonah Platt "Debra Messing"</title>
+    <desc>Being Jewish explores Jewish identity with unfiltered conversation.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116033000 +0000" stop="20270116043000 +0000" channel="jbs">
+    <title>Hampton Synagogue "Orthodox Shabbat Service"</title>
+    <desc>JBS provides the exclusive opportunity for people to share in the Orthodox Shabbat services of the Hampton Synagogue.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116043000 +0000" stop="20270116060000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>For those unable to attend services in person, JBS provides the exclusive opportunity for people to share in the services of Central Synagogue in Manhattan, one of the leading Reform synagogues in America.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116060000 +0000" stop="20270116070000 +0000" channel="jbs">
+    <title>Jewish 101 "What is a Jew?"</title>
+    <desc>While many people mistakenly think a Jew is a member of a religion or a race, the Jewish Tradition has a very different answer.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116070000 +0000" stop="20270116083000 +0000" channel="jbs">
+    <title>Central Synagogue "Reform Shabbat Service"</title>
+    <desc>Live Reform Friday night services led by Rabbi Angela Buchdahl, Cantor Dan Mutlu and the clergy and orchestra of Central Synagogue in Manhattan.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116083000 +0000" stop="20270116090000 +0000" channel="jbs">
+    <title>Jewish 101 "The Shabbat"</title>
+    <desc>Begin the study of the values and world view of the Jewish Tradition by exploring a fascinating wrinkle in the Ten Commandments.</desc>
+    <rating system="MPAA">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270116090000 +0000" stop="20270116110000 +0000" channel="jbs">
+    <title>Remembering Rabbi Mark S. Golub z”l</title>
+    <desc>A special tribute to JBS founder and Jewish media giant Rabbi Mark S. Golub z”l, with host David Harris and reflections from Jeff Gurock, Nancy Spielberg, Rabbis Yoffie, Potasnik, Hammerman and other JBS favorites and hosts.</desc>
     <rating system="MPAA">
       <value>TV-PG</value>
     </rating>
